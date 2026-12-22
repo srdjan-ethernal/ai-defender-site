@@ -1,0 +1,50 @@
+WEBVTT
+
+00:00.950 --> 00:04.374
+What happens when AI attacks a power company?
+
+00:04.474 --> 00:11.687
+We simulated it. The company is invented. The rules and the calculations are real code.
+
+00:12.437 --> 00:18.591
+The attacker starts on the internet. Its goal is the equipment that switches the power.
+
+00:18.691 --> 00:22.940
+Six AI agents look for a way in, all at once.
+
+00:23.690 --> 00:31.668
+On the left, people react after 45 minutes. On the right, AI Defender reacts every minute.
+
+00:31.768 --> 00:39.116
+After 21 minutes, the attacker on the left has reached the equipment. Nobody has reacted yet.
+
+00:39.216 --> 00:47.379
+AI Defender sees only uncertain alarms. It estimates where the attacker is, and cuts connections in its way.
+
+00:47.779 --> 00:54.728
+The attacker keeps trying other ways. After eight hours, it still hasn't reached the equipment.
+
+00:56.678 --> 01:03.521
+Now suppose that hijacked agents do reach the switches. Each command alone looks harmless.
+
+01:03.621 --> 01:08.890
+Without a guard, the third one leaves the hospital and the town centre in the dark.
+
+01:08.990 --> 01:18.542
+AI Defender first tries every command on a computed copy of the grid. The second one already waits for a person, and the lights stay on.
+
+01:19.292 --> 01:27.561
+We played 200 duels for each case. Every dot is one duel. Red means that the attacker got through.
+
+01:27.661 --> 01:34.509
+Against six fast agents, people stopped none. AI Defender stopped almost all.
+
+01:34.609 --> 01:40.253
+But one quiet, patient agent still got past it in about four of five duels.
+
+01:40.353 --> 01:46.601
+Keeping the border to the plant closed stopped most of those, but it gets in the way of daily work.
+
+01:47.351 --> 01:55.559
+This is a simulation, and it can't predict a real attack. It shows where a defence holds, and where it breaks.
+
