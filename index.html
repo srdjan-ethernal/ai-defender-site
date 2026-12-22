@@ -21,7 +21,7 @@ header .w{display:flex;justify-content:space-between;align-items:center;gap:20px
 .brand{font-weight:700;font-size:20px;color:#fff;text-decoration:none}header nav{display:flex;gap:26px;font-size:16px}header nav a{color:#c8d3dc;text-decoration:none}header nav a:hover{color:#fff}
 .hero{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center;padding-top:56px;padding-bottom:190px}
 .hero p{color:#c8d3dc;font-size:20px;margin:24px 0 32px;max-width:46ch}
-.btn{display:inline-block;background:#fff;color:var(--ink);font-weight:600;text-decoration:none;padding:14px 24px;border-radius:6px}.btn:hover{background:#dcebf9}
+.btn{display:inline-block;background:#fff;color:var(--ink);font-weight:600;text-decoration:none;padding:14px 24px;border-radius:6px}.btn:hover{background:#dcebf9}.mail{background:var(--blue);color:#fff}.mail:hover{background:#084a8c}
 .hero svg{width:100%;height:auto;font:600 15px "Segoe UI",system-ui,sans-serif}
 .go{stroke-dasharray:420;animation:go 2.2s .4s ease-out both}@keyframes go{from{stroke-dashoffset:420}to{stroke-dashoffset:0}}
 .film{margin-top:-130px}.film video{display:block;width:100%;aspect-ratio:16/9;border-radius:10px;background:var(--ink);box-shadow:0 18px 50px rgba(20,32,43,.28)}
@@ -39,13 +39,13 @@ figure{margin:56px 0 0}figure img{display:block;width:100%;height:auto;border:1p
 .now{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:44px}.now ul{margin:16px 0 0;padding:0;list-style:none}.now li{padding:13px 0;border-top:1px solid var(--line);font-size:17px}
 footer{margin-top:112px;border-top:1px solid var(--line);padding:32px 0 48px;color:var(--soft);font-size:16px}footer p+p{margin-top:6px}
 @media(max-width:900px){.hero,.two,.now,.rules{grid-template-columns:1fr;gap:36px}ol.path{grid-template-columns:1fr 1fr;gap:36px 28px}section{padding-top:76px}.hero{padding-top:28px}}
-@media(max-width:560px){ol.path{grid-template-columns:1fr}header nav a:not(:first-child){display:none}.w{padding-left:20px;padding-right:20px}.hero{padding-bottom:110px}.film{margin-top:-70px}.log td{padding:12px 14px}}
+@media(max-width:560px){ol.path{grid-template-columns:1fr}header nav a:not(:first-child):not(:last-child){display:none}.w{padding-left:20px;padding-right:20px}.hero{padding-bottom:110px}.film{margin-top:-70px}.log td{padding:12px 14px}}
 @media(prefers-reduced-motion:reduce){.go{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <div class="dark">
-<header><div class="w"><a class="brand" href="./">AI Defender</a><nav><a href="#demo">Demo</a><a href="#breakin">A break-in</a><a href="#agents">AI agents</a><a href="#today">What works today</a></nav></div></header>
+<header><div class="w"><a class="brand" href="./">AI Defender</a><nav><a href="#demo">Demo</a><a href="#breakin">A break-in</a><a href="#agents">AI agents</a><a href="#today">What works today</a><a href="#contact">Contact</a></nav></div></header>
 <div class="w hero">
   <div>
     <h1>Make the first database they find a fake one.</h1>
@@ -107,6 +107,11 @@ footer{margin-top:112px;border-top:1px solid var(--line);padding:32px 0 48px;col
     <div><h3>Working</h3><ul><li>Checks every tool call an AI agent makes through it</li><li>Fake database, firewall, admin site and AI assistant</li><li>Traps as separate programs over an encrypted link</li><li>Marked data and tracing of leaks</li><li>Damage map and containment plan from access logs</li><li>Sign-in with two steps, roles and an audit log</li></ul></div>
     <div><h3>Not yet</h3><ul><li>Cutting real connections or locking real accounts</li><li>Signals from real mail and sign-in systems, such as Microsoft 365</li><li>A trial of the traps across a real network</li><li>A trial in a company, to measure false alarms</li></ul></div>
   </div>
+</div></section>
+<section id="contact"><div class="w">
+  <h2>Try it with us</h2>
+  <p class="lead">We are looking for a company to run AI Defender in, watching only and blocking nothing. Questions are welcome too.</p>
+  <p style="margin-top:28px"><a class="btn mail" href="mailto:srdjan@ethernal.tech?subject=AI%20Defender">Write to srdjan@ethernal.tech</a></p>
 </div></section>
 </main>
 <footer><div class="w"><p>The company, people and attacks shown here are invented.</p><p>AI Defender is not connected with Microsoft Defender or Cisco AI Defense.</p></div></footer>
