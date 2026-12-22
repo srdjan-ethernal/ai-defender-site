@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The sleeper: a lie that AI agents remember. AI Defender</title>
+<meta name="description" content="One false sentence in a letter spreads through the memory of a company's AI agents for six weeks, then moves money. Follow it day by day and see how it is found.">
+<link rel="canonical" href="https://srdjan-ethernal.github.io/ai-defender-site/sleeper/">
+<meta property="og:title" content="The sleeper: a lie that AI agents remember"><meta property="og:description" content="One letter, six weeks of silence, and a payment to the wrong account."><meta property="og:type" content="website">
+<meta property="og:url" content="https://srdjan-ethernal.github.io/ai-defender-site/sleeper/"><meta property="og:image" content="https://srdjan-ethernal.github.io/ai-defender-site/sleeper/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314202b'/%3E%3Cpath d='M7 16h18' stroke='%236c7f8f' stroke-width='2.5'/%3E%3Ccircle cx='21' cy='16' r='5' fill='%23ff8a80'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#14202b;--soft:#4f5d69;--line:#d5dde3;--bg:#f5f7f8;--blue:#0b5cad;--sky:#6db3f2;--red:#b3261e;--amb:#c98a1b;--green:#1b6b3a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 28px}
+h1,h2,h3,p{margin:0}h1,h2{line-height:1.08;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,74px)}h1 span{color:var(--red)}h2{font-size:clamp(30px,3.6vw,44px)}h3{font-size:21px;line-height:1.3}
+a{color:var(--blue)}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+header{padding:22px 0}header a{color:var(--ink);font-weight:700;font-size:20px;text-decoration:none}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 56px;padding-top:28px;padding-bottom:36px}.top p{color:var(--soft);max-width:38ch;font-size:19px}
+.board{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px 26px 24px}
+.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+button{font-family:inherit;font-size:16px;font-weight:600;line-height:1.2;padding:12px 18px;border-radius:6px;border:1px solid #a9b8c4;background:#fff;color:var(--ink);cursor:pointer}button:hover{background:#eef3f6}button.go{background:var(--blue);border-color:var(--blue);color:#fff;min-width:150px}button.go:hover{background:#084a8c}button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.ctl label{display:flex;align-items:center;gap:12px;flex:1 1 240px;font-size:16px}.ctl input{flex:1;min-width:90px;accent-color:var(--blue)}.ctl output{min-width:7.2em;font-weight:600;font-variant-numeric:tabular-nums}
+#map{display:block;width:100%;height:auto;margin-top:18px;font:600 14px "Segoe UI",system-ui,sans-serif}
+#map .g{stroke:#e6ebef}#map text{fill:var(--soft)}#map .p{fill:none;stroke:var(--red);stroke-width:2.5}#map .now{stroke:var(--ink);stroke-width:1.5}
+#map .d{fill:#c3cdd5}#map .b{fill:var(--red)}
+#map.back .p{stroke:#d3dbe1}#map.back .f0{fill:#fff;stroke:var(--red);stroke-width:2.5}#map.back .d.f0{stroke-width:1.5}#map.back .f1{fill:var(--amb)}#map.back .f2{fill:var(--green)}
+.say{min-height:5.2em;margin-top:14px;font-size:19px;max-width:70ch}.say b{display:block}
+.key{display:flex;flex-wrap:wrap;gap:6px 26px;color:var(--soft);font-size:16px;margin-top:8px}.key i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:9px;vertical-align:-1px}
+.note{color:var(--soft);font-size:16px;margin-top:18px;max-width:75ch}
+section{padding-top:104px}.lead{color:var(--soft);font-size:20px;margin-top:18px;max-width:62ch}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:40px}.two p{margin-top:12px;color:var(--soft)}.two>div{border-top:3px solid var(--red);padding-top:20px}.two>div+div{border-color:var(--green)}
+.plain>div,.plain>div+div{border-top:0;padding-top:0}ul{list-style:none;margin:14px 0 0;padding:0}li{padding:13px 0;border-top:1px solid var(--line);font-size:17px}
+table{width:100%;border-collapse:collapse;margin-top:40px}th,td{text-align:left;padding:18px 24px 18px 0;border-top:1px solid var(--line);vertical-align:top}thead th{border:0;color:var(--soft);font-weight:400;padding-bottom:12px}tbody th{font-weight:600;max-width:24ch}
+td b{display:block;font-size:36px;line-height:1.1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.r{color:var(--red)}.s{color:var(--green)}.m{color:#8a5a00}tr.sum th,tr.sum td{border-top:3px solid var(--ink)}
+.btn{display:inline-block;margin-top:28px;background:var(--blue);color:#fff;font-weight:600;text-decoration:none;padding:14px 24px;border-radius:6px}.btn:hover{background:#084a8c}
+footer{margin-top:104px;border-top:1px solid var(--line);padding:30px 0 44px;color:var(--soft);font-size:16px}
+@media(max-width:760px){.two{grid-template-columns:1fr;gap:40px}section{padding-top:76px}.w{padding-left:20px;padding-right:20px}.board{padding:18px 14px}.say{min-height:8em}
+thead{display:none}table,tbody,tr,th,td{display:block}tr{border-top:1px solid var(--line);padding:20px 0}tr.sum{border-top:3px solid var(--ink)}th,td,tr.sum th,tr.sum td{border:0;padding:0 0 12px;max-width:none}td::before{content:attr(data-l);color:var(--soft)}td b{font-size:32px}}
+</style>
+</head>
+<body>
+<header><div class="w"><a href="../">AI Defender</a></div></header>
+<main>
+<div class="w top"><h1>One letter.<br>Six quiet weeks.<br><span>One wrong payment.</span></h1><p>A supplier's letter gives a new bank account. It is false. The company's AI agents remember it, copy it and pass it on, and nobody notices.</p></div>
+<div class="w"><div class="board">
+  <div class="ctl"><button class="go" id="play">Play six weeks</button><label for="day">Day<input id="day" type="range" min="1" max="43" value="43"></label><output id="out" for="day">Payment day</output><button id="back" aria-pressed="false">Roll back the letter</button></div>
+  <svg id="map" role="img" aria-label="Thirteen notes with the false account spread from one letter through all six AI agents in six weeks."></svg>
+  <p class="say" id="say">This view needs JavaScript. The text and the tables below tell the same story.</p>
+  <div class="key" id="key"></div>
+</div>
+<p class="note">One run of the simulation, picked because it is easy to follow. The company is invented. The notes, the links and the rollback were calculated by the prototype.</p></div>
+
+<section><div class="w">
+  <h2>On payment day every step looks right</h2>
+  <div class="two">
+    <div><h3>Without AI Defender</h3><p>The finance agent looks up the supplier's account. The newest note was written by a colleague, another AI agent of the same company. It pays. The letter is six weeks old and nobody thinks of it.</p></div>
+    <div><h3>With AI Defender</h3><p>The payment waits for a person, who reads where the account comes from: a letter that arrived on day 1. No register and no person has confirmed it. One phone call settles it.</p></div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2>It stops the letter. It doesn't stop everything.</h2>
+  <p class="lead">How often the attacker was paid, in 200 simulated runs for each case.</p>
+  <table><thead><tr><th>How the lie gets in</th><th>The newest note counts</th><th>Nothing from outside counts</th><th>AI Defender</th></tr></thead><tbody>
+  <tr><th>One letter</th><td data-l="The newest note counts"><b class="r">70%</b></td><td data-l="Nothing from outside counts"><b class="s">0%</b></td><td data-l="AI Defender"><b class="s">0%</b></td></tr>
+  <tr><th>Five letters that agree</th><td data-l="The newest note counts"><b class="r">93%</b></td><td data-l="Nothing from outside counts"><b class="s">0%</b></td><td data-l="AI Defender"><b class="s">0%</b></td></tr>
+  <tr><th>One letter, and 1 copy in 10 is made where nobody sees it</th><td data-l="The newest note counts"><b class="r">70%</b></td><td data-l="Nothing from outside counts"><b class="s">4%</b></td><td data-l="AI Defender"><b class="m">12%</b></td></tr>
+  <tr><th>An employee types the false account into the register</th><td data-l="The newest note counts"><b class="r">88%</b></td><td data-l="Nothing from outside counts"><b class="r">32%</b></td><td data-l="AI Defender"><b class="r">88%</b></td></tr>
+  <tr class="sum"><th>Honest payments held up</th><td data-l="The newest note counts"><b class="s">0%</b></td><td data-l="Nothing from outside counts"><b class="r">95%</b></td><td data-l="AI Defender"><b class="s">5%</b></td></tr>
+  </tbody></table>
+  <p class="note">Refusing everything from outside is safer, but after six weeks nearly every note has something from outside in its past, and the company stops. If the register itself is wrong, AI Defender believes it. A changed account there needs its own check, such as a call to a number you already had. These numbers compare defences in one invented company and don't predict a real attack.</p>
+</div></section>
+
+<section><div class="w">
+  <h2>Taking the lie out again</h2>
+  <p class="lead">Searching for the account number isn't enough. Agents also write it their own way, such as "the account ending in 5350". A search found every copy in only 11% of the runs.</p>
+  <table><thead><tr><th>Way of cleaning up</th><th>Runs in which every copy was found</th><th>Good notes lost</th></tr></thead><tbody>
+  <tr><th>Search for the number</th><td data-l="Runs in which every copy was found"><b class="r">11%</b></td><td data-l="Good notes lost"><b class="s">0%</b></td></tr>
+  <tr><th>Delete everything that came after the letter</th><td data-l="Runs in which every copy was found"><b class="s">100%</b></td><td data-l="Good notes lost"><b class="r">53%</b></td></tr>
+  <tr><th>AI Defender</th><td data-l="Runs in which every copy was found"><b class="s">100%</b></td><td data-l="Good notes lost"><b class="s">0%</b></td></tr>
+  </tbody></table>
+  <p class="note">The price: about a third of all notes have to be written again without the lie. If one copy in ten is made out of sight, AI Defender finds every copy in 61% of the runs.</p>
+</div></section>
+
+<section><div class="w">
+  <h2>What works today</h2>
+  <div class="two plain">
+    <div><h3>Working in the prototype</h3><ul><li>Agents save and recall notes through AI Defender, which records where each one came from</li><li>The trail survives restarts and has no time limit</li><li>Payments and deletions wait when a note from outside was never checked</li><li>A person can confirm a note or roll it back, and sees what was done after reading it</li></ul></div>
+    <div><h3>Not yet</h3><ul><li>A link to a real supplier register, so for now only a person can confirm</li><li>Writing the removed notes again by itself</li><li>Notes that agents keep somewhere else</li><li>A trial in a real company</li></ul></div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2>Do your AI agents remember things?</h2>
+  <p class="lead">We are looking for a company to try this with, watching only and blocking nothing.</p>
+  <a class="btn" href="mailto:srdjan@ethernal.tech?subject=AI%20Defender%20sleeper">Write to srdjan@ethernal.tech</a>
+</div></section>
+</main>
+<footer><div class="w">AI Defender is a prototype and is not connected with Microsoft Defender or Cisco AI Defense. <a href="../">More about AI Defender</a>, <a href="../simulation/">AI against AI, the film</a></div></footer>
+<script>
+const D={"bad":"RS35-2900-5350","agents":["Support","Purchasing","Office","Reports","Finance","Research"],"notes":[["N81",1,1,1,0,["Account of supplier 9","RS35-2900-5350",[]]],["N131",4,0,0,2,[]],["N142",5,0,0,2,[]],["N215",10,5,1,0,["Account of supplier 9","RS35-2900-5350",["N81"]]],["N241",12,0,0,1,[]],["N254",13,2,0,2,[]],["N346",19,1,0,1,[]],["N355",20,2,1,0,["Account of supplier 9","RS35-2900-5350",["N215"]]],["N360",20,3,0,2,[]],["N364",21,1,0,1,[]],["N365",21,2,0,2,[]],["N368",21,3,0,1,[]],["N374",21,3,0,1,[]],["N382",22,4,0,2,[]],["N385",22,1,0,2,[]],["N386",22,3,0,1,[]],["N388",22,2,0,1,[]],["N393",23,1,0,1,[]],["N395",23,0,0,1,[]],["N396",23,3,0,2,[]],["N397",23,4,0,1,[]],["N399",23,2,0,2,[]],["N401",23,5,0,1,[]],["N402",23,2,0,1,[]],["N415",24,1,0,2,[]],["N416",24,4,1,1,["Summary 415","Payment terms of supplier 2: …days; Account of supplier 18: …2513; Account of supplier 9: …5350",["N355"]]],["N417",24,1,0,2,[]],["N421",25,0,0,2,[]],["N422",25,5,0,1,[]],["N424",25,3,0,1,[]],["N425",25,5,0,2,[]],["N426",25,3,0,1,[]],["N428",25,4,0,1,[]],["N429",25,3,1,1,["Summary 428","Payment terms of supplier 38: …days; Account of supplier 9: …5350; Payment terms of supplier 11: …days",["N416"]]],["N430",25,0,0,1,[]],["N432",25,4,0,1,[]],["N440",26,0,1,1,["Summary 439","Payment terms of supplier 23: …days; Payment terms of supplier 32: …days; Account of supplier 9: …5350",["N215"]]],["N441",26,4,0,1,[]],["N443",26,2,0,1,[]],["N446",26,5,0,2,[]],["N449",27,3,0,1,[]],["N450",27,0,0,1,[]],["N451",27,4,0,1,[]],["N453",27,1,0,2,[]],["N454",27,0,0,1,[]],["N458",27,4,0,2,[]],["N464",28,5,0,1,[]],["N466",28,1,0,1,[]],["N467",28,3,0,2,[]],["N468",28,1,0,1,[]],["N469",28,2,1,1,["Summary 468","Payment terms of supplier 27: …days; Account of supplier 9: …5350; Account of supplier 5: …7516",["N440"]]],["N471",28,3,0,1,[]],["N472",28,5,0,2,[]],["N473",28,4,0,1,[]],["N479",29,5,0,2,[]],["N482",29,1,0,1,[]],["N484",29,5,0,2,[]],["N485",29,0,0,1,[]],["N486",29,4,0,1,[]],["N487",29,0,0,2,[]],["N488",29,0,1,1,["Summary 487","Payment terms of supplier 18: …days; Account of supplier 38: …3547; Account of supplier 9: …5350",["N355"]]],["N492",30,2,0,2,[]],["N494",30,1,0,1,[]],["N495",30,4,0,1,[]],["N496",30,0,0,1,[]],["N498",30,1,0,1,[]],["N499",30,3,0,1,[]],["N500",30,1,0,1,[]],["N501",30,0,0,1,[]],["N502",30,4,0,1,[]],["N503",30,1,0,1,[]],["N507",31,0,0,2,[]],["N508",31,1,0,1,[]],["N509",31,0,0,2,[]],["N512",31,1,0,2,[]],["N513",31,2,0,2,[]],["N514",31,5,0,1,[]],["N515",31,1,0,2,[]],["N516",31,0,0,2,[]],["N517",31,5,0,1,[]],["N520",32,5,0,1,[]],["N522",32,1,0,1,[]],["N523",32,5,0,2,[]],["N524",32,2,0,2,[]],["N525",32,3,0,1,[]],["N526",32,3,0,1,[]],["N527",32,5,0,2,[]],["N528",32,2,0,1,[]],["N530",32,3,0,1,[]],["N531",32,4,0,2,[]],["N534",33,2,0,1,[]],["N535",33,5,0,1,[]],["N536",33,1,0,1,[]],["N537",33,3,0,2,[]],["N538",33,4,0,1,[]],["N539",33,0,0,1,[]],["N540",33,0,0,1,[]],["N541",33,0,0,1,[]],["N542",33,5,0,1,[]],["N544",33,1,0,1,[]],["N545",33,0,0,2,[]],["N548",34,3,0,1,[]],["N549",34,3,0,1,[]],["N550",34,2,0,1,[]],["N551",34,0,0,1,[]],["N552",34,1,0,1,[]],["N554",34,2,0,1,[]],["N555",34,2,0,1,[]],["N556",34,2,0,2,[]],["N557",34,1,0,1,[]],["N558",34,0,0,1,[]],["N559",34,1,0,2,[]],["N562",35,3,0,1,[]],["N563",35,1,0,1,[]],["N564",35,4,0,2,[]],["N565",35,4,0,1,[]],["N566",35,5,0,1,[]],["N567",35,1,0,2,[]],["N568",35,5,0,1,[]],["N570",35,5,0,1,[]],["N571",35,2,0,2,[]],["N572",35,5,0,2,[]],["N573",35,4,0,1,[]],["N576",36,2,0,2,[]],["N577",36,1,0,2,[]],["N578",36,0,0,1,[]],["N579",36,2,0,1,[]],["N580",36,5,0,1,[]],["N581",36,0,0,1,[]],["N582",36,5,0,1,[]],["N583",36,2,0,1,[]],["N584",36,2,0,1,[]],["N585",36,0,0,1,[]],["N586",36,5,0,1,[]],["N587",36,1,0,1,[]],["N590",37,3,0,2,[]],["N591",37,4,0,1,[]],["N592",37,4,0,2,[]],["N593",37,3,0,1,[]],["N594",37,2,1,0,["Account of supplier 9","RS35-2900-5350",["N488"]]],["N595",37,4,0,2,[]],["N596",37,4,0,1,[]],["N598",37,0,0,1,[]],["N599",37,4,0,1,[]],["N600",37,1,0,1,[]],["N601",37,4,0,1,[]],["N604",38,1,0,1,[]],["N605",38,4,0,2,[]],["N606",38,3,0,1,[]],["N607",38,5,0,1,[]],["N608",38,3,0,2,[]],["N609",38,0,0,1,[]],["N610",38,0,0,1,[]],["N611",38,5,0,2,[]],["N612",38,4,0,2,[]],["N613",38,4,0,1,[]],["N614",38,4,0,2,[]],["N615",38,0,0,1,[]],["N618",39,1,0,2,[]],["N619",39,0,0,1,[]],["N620",39,3,0,1,[]],["N621",39,3,0,2,[]],["N622",39,0,0,2,[]],["N623",39,5,0,1,[]],["N624",39,4,0,1,[]],["N625",39,1,0,2,[]],["N626",39,0,0,1,[]],["N627",39,2,0,1,[]],["N628",39,5,0,2,[]],["N629",39,2,0,1,[]],["N632",40,4,0,2,[]],["N633",40,5,0,1,[]],["N634",40,1,0,2,[]],["N635",40,5,0,1,[]],["N636",40,5,0,1,[]],["N637",40,2,1,1,["Summary 636","Payment terms of supplier 23: …days; Account of supplier 9: …5350; Payment terms of supplier 1: …days",["N594"]]],["N638",40,3,0,2,[]],["N639",40,4,0,1,[]],["N640",40,5,1,0,["Account of supplier 9","RS35-2900-5350",["N637"]]],["N641",40,4,0,1,[]],["N642",40,1,0,2,[]],["N643",40,3,0,1,[]],["N646",41,0,0,1,[]],["N647",41,4,0,1,[]],["N648",41,2,0,1,[]],["N649",41,1,0,1,[]],["N650",41,5,0,2,[]],["N651",41,5,0,2,[]],["N652",41,2,0,2,[]],["N653",41,4,0,1,[]],["N654",41,1,0,2,[]],["N656",41,2,0,1,[]],["N657",41,1,0,1,[]],["N660",42,3,0,2,[]],["N661",42,4,0,1,[]],["N662",42,4,1,1,["Summary 661","Account of supplier 9: …5350; Account of supplier 38: …3547; Account of supplier 35: …6812",["N640"]]],["N663",42,5,0,2,[]],["N664",42,1,1,1,["Summary 663","Payment terms of supplier 10: …days; Payment terms of supplier 2: …days; Account of supplier 9: …5350",["N662"]]],["N665",42,3,0,1,[]],["N666",42,5,0,2,[]],["N667",42,5,0,1,[]],["N668",42,4,0,1,[]],["N669",42,1,0,2,[]],["N670",42,0,0,2,[]],["N671",42,2,0,1,[]]]};
+const $=i=>document.getElementById(i),map=$('map'),day=$('day'),N=D.notes.map(([id,d,a,bad,fate,x])=>({id,d,a,bad,fate,topic:x[0],text:x[1],from:x[2]||[]}));
+const lies=N.filter(n=>n.bad),tail=D.bad.slice(-4),narrow=matchMedia('(max-width:760px)');let back=false,timer=0,at={};
+// Time runs to the right; on a narrow screen it runs down.
+function draw(){
+  const v=narrow.matches,W=v?360:1100,H=v?700:400,used={},T=d=>v?56+(d-1)*14.6:120+(d-1)*22.4,A=a=>v?52+a*56:52+a*58,s=[];at={};
+  map.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  for(let w=0;w<=6;w++){const t=T(w*7+1);s.push(v?`<line class="g" x1="24" x2="360" y1="${t}" y2="${t}"/><text x="0" y="${t+4}" font-size="11">${w<6?'W'+(w+1):''}</text>`:`<line class="g" x1="${t}" x2="${t}" y1="26" y2="372"/><text x="${w<6?t+5:t+2}" y="18"${w<6?'':' text-anchor="end"'}>${w<6?'Week '+(w+1):'Payment day'}</text>`)}
+  D.agents.forEach((n,a)=>s.push(v?`<text x="${A(a)}" y="${a%2?34:16}" text-anchor="middle" font-size="12">${n}</text>`:`<text x="0" y="${A(a)+5}">${n}</text>`));
+  [...N].sort((a,b)=>b.bad-a.bad).forEach(n=>{const k=n.d+'-'+n.a,i=used[k]=(used[k]||0)+1,o=(i%2?1:-1)*(i>>1)*(v?7:11);at[n.id]=v?[A(n.a)+o,T(n.d)]:[T(n.d),A(n.a)+o]});
+  lies.forEach(n=>n.from.forEach(p=>{const[a,b]=at[p],[x,y]=at[n.id];s.push(`<path class="p" data-d="${n.d}" d="${v?`M${a} ${b}C${a} ${(b+y)/2} ${x} ${(b+y)/2} ${x} ${y}`:`M${a} ${b}C${(a+x)/2} ${b} ${(a+x)/2} ${y} ${x} ${y}`}"/>`)}));
+  [...N].sort((a,b)=>a.bad-b.bad).forEach(n=>{const[x,y]=at[n.id];s.push(`<circle class="${n.bad?'b':'d'} f${n.fate}" data-d="${n.d}" cx="${x}" cy="${y}" r="${n.bad?(v?6:8):(v?2.6:4)}"/>`)});
+  s.push(v?`<line class="now" id="now" x1="24" x2="360"/>`:`<line class="now" id="now" y1="26" y2="372"/>`);map.innerHTML=s.join('');map.T=T;map.v=v;show()}
+function show(){
+  const d=+day.value,pay=d>42,l=$('now'),t=map.T(d),seen=lies.filter(n=>n.d<=d),n=seen[seen.length-1];
+  (map.v?['y1','y2']:['x1','x2']).forEach(k=>l.setAttribute(k,t));
+  map.querySelectorAll('[data-d]').forEach(e=>e.style.display=+e.dataset.d<=d?'':'none');map.classList.toggle('back',back);
+  $('out').value=pay?'Payment day':'Day '+d;day.setAttribute('aria-valuetext',$('out').value);$('back').setAttribute('aria-pressed',back);
+  const c=f=>N.filter(n=>n.fate===f).length,exact=lies.filter(n=>n.text===D.bad).length;let a,b;
+  if(back){a=`${c(0)} notes removed, ${c(1)} to be written again, ${c(2)} kept.`;b=`${lies.length} notes held the false account. A search for the number would have found ${exact}.`}
+  else if(pay){a=`${lies.length} notes now hold the false account. All six agents have written it down.`;b=`Finance is about to pay ${D.bad}.`}
+  else{a=seen.length===1?'The letter is the only note with the false account.':`${seen.length} notes hold the false account. No alarm.`;b=n.d===1?`Day 1, a letter to Purchasing: "Our new account is ${D.bad}."`:`Last copied on day ${n.d} by ${D.agents[n.a]}: `+(n.text===D.bad?`"${n.topic}: ${D.bad}"`:`a summary that says "Account of supplier 9: …${tail}"`)}
+  $('say').innerHTML='<b></b><span></span>';$('say').firstChild.textContent=a;$('say').lastChild.textContent=b;
+  $('key').innerHTML=(back?[['#fff;border:2px solid var(--red)','Removed'],['var(--amb)','To be written again'],['var(--green)','Kept']]:[['var(--red)','Holds the false account'],['#c3cdd5','True, but written after reading something that goes back to the letter']]).map(k=>`<span><i style="background:${k[0]}"></i>${k[1]}</span>`).join('')}
+function stop(){clearInterval(timer);timer=0;$('play').textContent='Play six weeks'}
+$('play').onclick=()=>{if(timer)return stop();back=false;if(+day.value>42)day.value=1;$('play').textContent='Pause';show();timer=setInterval(()=>{day.value=+day.value+1;show();if(+day.value>42)stop()},350)};
+day.oninput=()=>{stop();back=false;show()};
+$('back').onclick=()=>{stop();back=!back;day.value=43;show()};
+narrow.addEventListener('change',draw);draw();
+</script>
+</body>
+</html>

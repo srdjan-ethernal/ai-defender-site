@@ -38,6 +38,7 @@ figure{margin:56px 0 0}figure img{display:block;width:100%;height:auto;border:1p
 .band{margin-top:112px;padding:88px 0}
 .now{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:44px}.now ul{margin:16px 0 0;padding:0;list-style:none}.now li{padding:13px 0;border-top:1px solid var(--line);font-size:17px}
 footer{margin-top:112px;border-top:1px solid var(--line);padding:32px 0 48px;color:var(--soft);font-size:16px}footer p+p{margin-top:6px}
+@media(max-width:1000px){header nav a[href="#breakin"],header nav a[href="#agents"]{display:none}.brand,header nav a{white-space:nowrap}}
 @media(max-width:900px){.hero,.two,.now,.rules{grid-template-columns:1fr;gap:36px}ol.path{grid-template-columns:1fr 1fr;gap:36px 28px}section{padding-top:76px}.hero{padding-top:28px}}
 @media(max-width:560px){ol.path{grid-template-columns:1fr}header nav a:not(:first-child):not(:last-child){display:none}.w{padding-left:20px;padding-right:20px}.hero{padding-bottom:110px}.film{margin-top:-70px}.log td{padding:12px 14px}}
 @media(prefers-reduced-motion:reduce){.go{animation:none}html{scroll-behavior:auto}}
@@ -45,7 +46,7 @@ footer{margin-top:112px;border-top:1px solid var(--line);padding:32px 0 48px;col
 </head>
 <body>
 <div class="dark">
-<header><div class="w"><a class="brand" href="./">AI Defender</a><nav><a href="#demo">Demo</a><a href="#breakin">A break-in</a><a href="#agents">AI agents</a><a href="simulation/">Simulation</a><a href="#today">What works today</a><a href="#contact">Contact</a></nav></div></header>
+<header><div class="w"><a class="brand" href="./">AI Defender</a><nav><a href="#demo">Demo</a><a href="#breakin">A break-in</a><a href="#agents">AI agents</a><a href="simulation/">Simulation</a><a href="sleeper/">Sleeper</a><a href="#today">What works today</a><a href="#contact">Contact</a></nav></div></header>
 <div class="w hero">
   <div>
     <h1>Make the first database they find a fake one.</h1>
@@ -96,6 +97,11 @@ footer{margin-top:112px;border-top:1px solid var(--line);padding:32px 0 48px;col
   <figure><a href="simulation/"><img src="simulation/poster.webp" width="1920" height="1080" loading="lazy" alt="Two maps of the same attack. Against people the attacker reaches the equipment after 21 minutes, against AI Defender not in eight hours."></a></figure>
 </div></section>
 
+<section id="sleeper"><div class="w two">
+  <figure><a href="sleeper/"><img src="sleeper/spread.webp" width="1600" height="900" loading="lazy" alt="Six AI agents over six weeks. A red line runs from one letter through thirteen notes until all six agents have written down the false account."></a></figure>
+  <div><h2>A lie your agents remember</h2><p>A letter gives a false bank account. AI agents copy it from each other for six weeks, until one of them pays. AI Defender remembers where every note came from, so the payment waits and the lie can be taken out.</p><p><a class="btn mail" href="sleeper/">Follow the lie day by day</a></p></div>
+</div></section>
+
 <div class="dark band"><div class="w">
   <h2>AI advises. Rules decide.</h2>
   <div class="rules">
@@ -109,7 +115,7 @@ footer{margin-top:112px;border-top:1px solid var(--line);padding:32px 0 48px;col
   <h2>What works today</h2>
   <p class="lead">AI Defender is a prototype. It has not yet guarded a real company.</p>
   <div class="now">
-    <div><h3>Working</h3><ul><li>Checks every tool call an AI agent makes through it</li><li>Fake database, firewall, admin site and AI assistant</li><li>Traps as separate programs over an encrypted link</li><li>Marked data and tracing of leaks</li><li>Damage map and containment plan from access logs</li><li>Sign-in with two steps, roles and an audit log</li></ul></div>
+    <div><h3>Working</h3><ul><li>Checks every tool call an AI agent makes through it</li><li>Fake database, firewall, admin site and AI assistant</li><li>Traps as separate programs over an encrypted link</li><li>Marked data and tracing of leaks</li><li>Origin and rollback of what AI agents remember</li><li>Damage map and containment plan from access logs</li><li>Sign-in with two steps, roles and an audit log</li></ul></div>
     <div><h3>Not yet</h3><ul><li>Cutting real connections or locking real accounts</li><li>Signals from real mail and sign-in systems, such as Microsoft 365</li><li>A trial of the traps across a real network</li><li>A trial in a company, to measure false alarms</li></ul></div>
   </div>
 </div></section>
