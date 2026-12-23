@@ -25,7 +25,7 @@ header .w{display:flex;justify-content:space-between;align-items:center;gap:20px
 .hero svg{width:100%;height:auto;font:600 15px "Segoe UI",system-ui,sans-serif}
 .go{stroke-dasharray:420;animation:go 2.2s .4s ease-out both}@keyframes go{from{stroke-dashoffset:420}to{stroke-dashoffset:0}}
 .film{margin-top:-130px}.film video{display:block;width:100%;aspect-ratio:16/9;border-radius:10px;background:var(--ink);box-shadow:0 18px 50px rgba(20,32,43,.28)}
-.film p{max-width:none;color:var(--soft);font-size:16px;margin-top:14px}
+.plainfilm{margin-top:0!important}.plainfilm video{margin-top:36px}.film>p:last-child{max-width:none;color:var(--soft);font-size:16px;margin-top:14px}
 section{padding:104px 0 0}section>.w>p.lead{font-size:20px;color:var(--soft);margin-top:18px}
 ol.path{list-style:none;counter-reset:s;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0 32px}
 .path li{counter-increment:s;border-top:3px solid var(--red);padding-top:18px}.path li:nth-child(-n+3){border-top:3px dashed var(--blue)}
@@ -51,7 +51,7 @@ footer{margin-top:112px;border-top:1px solid var(--line);padding:32px 0 48px;col
   <div>
     <h1>Make the first database they find a fake one.</h1>
     <p>AI Defender protects digital companies from attacks run with AI. It catches intruders in fake systems, shows what they touched and plans how to shut them out.</p>
-    <a class="btn" href="#demo">Watch the demo, under 2 minutes</a>
+    <a class="btn" href="#teaser">Watch the teaser, 1 minute</a>
   </div>
   <svg viewBox="0 0 480 330" role="img" aria-label="An intruder from the internet reaches a fake customer database. The real one is not touched.">
     <g fill="none" stroke="#4b5c6b" stroke-width="2"><path d="M130 165C190 165 180 60 240 60"/><path d="M360 60H390V165"/></g>
@@ -64,14 +64,20 @@ footer{margin-top:112px;border-top:1px solid var(--line);padding:32px 0 48px;col
 </div>
 </div>
 <main>
-<div class="w film" id="demo">
-  <video controls preload="metadata" poster="assets/poster.webp"><source src="assets/demo.mp4" type="video/mp4"><track kind="captions" src="assets/demo.vtt" srclang="en" label="English">Your browser can't play this video. <a href="assets/demo.mp4">Download it</a>.</video>
-  <p>The prototype protecting an invented company. English narration, subtitles available.</p>
+<div class="w film" id="teaser">
+  <video controls playsinline preload="metadata" poster="assets/teaser.webp"><source src="assets/teaser.mp4" type="video/mp4"><track kind="captions" src="assets/teaser.vtt" srclang="en" label="English">Your browser can't play this video. <a href="assets/teaser.mp4">Download it</a>.</video>
+  <p>Where AI Defender is going, in one minute. English narration, subtitles available.</p>
 </div>
+
+<section id="demo"><div class="w film plainfilm">
+  <h2>The prototype at work</h2>
+  <p class="lead">What runs today, protecting an invented company. English narration, subtitles available.</p>
+  <video controls preload="metadata" poster="assets/poster.webp"><source src="assets/demo.mp4" type="video/mp4"><track kind="captions" src="assets/demo.vtt" srclang="en" label="English">Your browser can't play this video. <a href="assets/demo.mp4">Download it</a>.</video>
+</div></section>
 
 <section id="breakin"><div class="w">
   <h2>A break-in, from the first step to the last</h2>
-  <p class="lead">This is the exercise shown in the video. The intruder walks into the traps before anyone looks for the damage.</p>
+  <p class="lead">This is the exercise shown in the demo. The intruder walks into the traps before anyone looks for the damage.</p>
   <ol class="path">
     <li><h3>Finds a forgotten password</h3><p>It lies in a settings file on an old admin site. The site is fake, and that password was made for this visitor alone.</p></li>
     <li><h3>Takes the customers</h3><p>The password opens a fake database with 480 invented people. No other visitor gets the same ones.</p></li>
@@ -136,7 +142,7 @@ footer{margin-top:112px;border-top:1px solid var(--line);padding:32px 0 48px;col
   <p class="lead">AI Defender is a prototype. It has not yet guarded a real company.</p>
   <div class="now">
     <div><h3>Working</h3><ul><li>Checks every tool call an AI agent makes through it</li><li>Fake database, firewall, admin site and AI assistant</li><li>Traps as separate programs over an encrypted link</li><li>Marked data and tracing of leaks</li><li>Origin and rollback of what AI agents remember</li><li>Facts, sums and checks for the people who approve</li><li>Holding one task instead of stopping the whole agent</li><li>Test questions for tools that look something up</li><li>Damage map and containment plan from access logs</li><li>Sign-in with two steps, roles and an audit log</li></ul></div>
-    <div><h3>Not yet</h3><ul><li>Cutting real connections or locking real accounts</li><li>Signals from real mail and sign-in systems, such as Microsoft 365</li><li>A trial of the traps across a real network</li><li>A trial in a company, to measure false alarms</li></ul></div>
+    <div><h3>Not yet</h3><ul><li>Following attacks around the world, and choosing the defence by itself, as in the teaser</li><li>Cutting real connections or locking real accounts</li><li>Signals from real mail and sign-in systems, such as Microsoft 365</li><li>A trial of the traps across a real network</li><li>A trial in a company, to measure false alarms</li></ul></div>
   </div>
 </div></section>
 <section id="contact"><div class="w">
