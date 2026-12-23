@@ -38,9 +38,10 @@ thead{display:none}table,tbody,tr,th,td{display:block}tr{border-top:1px solid va
 .reads p:first-child{color:var(--soft)}#got{display:block;font-size:clamp(34px,5vw,60px);font-weight:700;letter-spacing:.02em;line-height:1.15;color:var(--red);overflow-wrap:anywhere;margin:6px 0 14px}#got.no{color:var(--green);font-size:34px;letter-spacing:-.01em}
 @media(max-width:760px){.pair{grid-template-columns:1fr}.sheet{padding:18px 16px}#rep,#rep tbody{display:table;width:100%}#rep tbody{display:table-row-group}#rep tr{display:table-row;padding:0}#rep td,#rep th{display:table-cell;border-top:1px solid var(--line);padding:6px 8px 6px 0;font-size:16px}}
 </style>
+<link rel="stylesheet" href="../assets/menu.css">
 </head>
 <body>
-<header><div class="w"><a href="../">AI Defender</a></div></header>
+<header class="top-bar"><div class="w"><a class="brand" href="../">AI Defender</a><nav aria-label="Main"><details class="menu"><summary>Features</summary><div class="panel"><div><b>Intruders</b><a href="../break-in/">A break-in, step by step</a><a href="../marked-data/">Stolen data that tells on the thief</a><a href="../simulation/">AI attacks, AI defends</a></div><div><b>AI agents</b><a href="../agents/">Agents turned against you</a><a href="../sleeper/">A lie your agents remember</a><a href="../waiting-tool/">A tool that waits</a></div><div><b>People and company</b><a href="../signature/">The person who has stopped reading</a><a href="../quiet-deal/" aria-current="page">Agents that talk in front of everyone</a><a href="../autoimmune/">When the defence stops the company</a></div></div></details><a href="../#contact">Contact</a></nav></div></header>
 <main>
 <div class="w top"><h1>Every line is true.<br><span>The order is the message.</span></h1><p>An AI agent that knows a secret can hide it in an ordinary report. People read the report and find nothing. Another agent reads the secret.</p></div>
 <div class="w"><div class="board">
@@ -130,5 +131,6 @@ function draw(){
   document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.v===view))}
 $('word').oninput=draw;$('way').onchange=()=>{view=0;draw()};document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{view=+b.dataset.v;draw()});draw();
 </script>
+<script src="../assets/menu.js"></script>
 </body>
 </html>

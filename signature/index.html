@@ -42,9 +42,10 @@ thead{display:none}table,tbody,tr,th,td{display:block}tr{border-top:1px solid va
 .cards{display:grid;gap:14px;margin-top:18px}.one{border:1px solid var(--line);border-radius:10px;padding:16px 20px;display:grid;grid-template-columns:1fr auto;gap:8px 28px;align-items:center}.one ul{margin:4px 0 0;list-style:disc;padding-left:20px}.one li{border:0;padding:1px 0;font-weight:600}.one .btns{margin:0}.one .btns button{padding:12px 16px}.one.off{opacity:.55}
 @media(max-width:760px){.intro,.play,.one{grid-template-columns:1fr}.known thead{display:none}.known,.known tbody{display:table;width:100%}.known tbody{display:table-row-group}.known tr{display:table-row;padding:0}.known th,.known td,.known tbody th{display:table-cell;border-top:1px solid var(--line);padding:7px 8px 7px 0}.known caption{display:table-caption}}
 </style>
+<link rel="stylesheet" href="../assets/menu.css">
 </head>
 <body>
-<header><div class="w"><a href="../">AI Defender</a></div></header>
+<header class="top-bar"><div class="w"><a class="brand" href="../">AI Defender</a><nav aria-label="Main"><details class="menu"><summary>Features</summary><div class="panel"><div><b>Intruders</b><a href="../break-in/">A break-in, step by step</a><a href="../marked-data/">Stolen data that tells on the thief</a><a href="../simulation/">AI attacks, AI defends</a></div><div><b>AI agents</b><a href="../agents/">Agents turned against you</a><a href="../sleeper/">A lie your agents remember</a><a href="../waiting-tool/">A tool that waits</a></div><div><b>People and company</b><a href="../signature/" aria-current="page">The person who has stopped reading</a><a href="../quiet-deal/">Agents that talk in front of everyone</a><a href="../autoimmune/">When the defence stops the company</a></div></div></details><a href="../#contact">Contact</a></nav></div></header>
 <main>
 <div class="w top"><h1>Thirty payments. Two minutes.<br><span>Who reads the last one?</span></h1><p>AI agents ask, and a person decides. An attacker who can't get past the rules can wear that person out. See how it feels.</p></div>
 <div class="w"><div class="board" id="game">
@@ -145,5 +146,6 @@ function second(){
   $('.done h2').focus({preventScroll:true});$('#game').scrollIntoView({block:'start'})}
 make();intro();
 </script>
+<script src="../assets/menu.js"></script>
 </body>
 </html>

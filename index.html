@@ -2,148 +2,39 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AI Defender: defence for companies attacked with AI</title>
-<meta name="description" content="AI Defender catches intruders in fake systems, shows what they touched and plans how to shut them out. Watch the prototype.">
+<title>AI Defender: when the attacker is AI</title>
+<meta name="description" content="More and more attacks are carried out by AI. AI Defender is a defence that is AI too. Watch the teaser and see what the prototype does today.">
 <link rel="canonical" href="https://srdjan-ethernal.github.io/ai-defender-site/">
-<meta property="og:title" content="AI Defender"><meta property="og:description" content="Make the first database they find a fake one."><meta property="og:type" content="website">
+<meta property="og:title" content="AI Defender: when the attacker is AI"><meta property="og:description" content="More and more attacks are carried out by AI. AI Defender is a defence that is AI too. Watch the teaser and see what the prototype does today."><meta property="og:type" content="website">
 <meta property="og:url" content="https://srdjan-ethernal.github.io/ai-defender-site/"><meta property="og:image" content="https://srdjan-ethernal.github.io/ai-defender-site/assets/share.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314202b'/%3E%3Crect x='7' y='10' width='18' height='12' rx='2' fill='none' stroke='%236db3f2' stroke-width='2.5' stroke-dasharray='4 2.6'/%3E%3C/svg%3E">
-<style>
-:root{--ink:#14202b;--soft:#4f5d69;--line:#d5dde3;--bg:#f5f7f8;--blue:#0b5cad;--sky:#6db3f2;--red:#b3261e;--rose:#ff8a80;--green:#1b6b3a}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
-.w{max-width:1160px;margin:0 auto;padding:0 28px}
-h1,h2,h3{line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:balance}
-h1{font-size:clamp(40px,5.6vw,68px);font-weight:700}h2{font-size:clamp(30px,3.6vw,44px)}h3{font-size:21px;letter-spacing:-.01em;line-height:1.3}
-p{margin:0;max-width:62ch}a{color:var(--blue)}a:focus-visible,video:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
-.dark{background:var(--ink);color:#fff}
-header .w{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:22px;padding-bottom:22px}
-.brand{font-weight:700;font-size:20px;color:#fff;text-decoration:none}header nav{display:flex;gap:26px;font-size:16px}header nav a{color:#c8d3dc;text-decoration:none}header nav a:hover{color:#fff}
-.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center;padding-top:56px;padding-bottom:190px}
-.hero p{color:#c8d3dc;font-size:20px;margin:24px 0 32px;max-width:46ch}
-.btn{display:inline-block;background:#fff;color:var(--ink);font-weight:600;text-decoration:none;padding:14px 24px;border-radius:6px}.btn:hover{background:#dcebf9}.mail{background:var(--blue);color:#fff}.mail:hover{background:#084a8c}
-.hero svg{width:100%;height:auto;font:600 15px "Segoe UI",system-ui,sans-serif}
-.go{stroke-dasharray:420;animation:go 2.2s .4s ease-out both}@keyframes go{from{stroke-dashoffset:420}to{stroke-dashoffset:0}}
-.film{margin-top:-130px}.film video{display:block;width:100%;aspect-ratio:16/9;border-radius:10px;background:var(--ink);box-shadow:0 18px 50px rgba(20,32,43,.28)}
-.plainfilm{margin-top:0!important}.plainfilm video{margin-top:36px}.film>p:last-child{max-width:none;color:var(--soft);font-size:16px;margin-top:14px}
-section{padding:104px 0 0}section>.w>p.lead{font-size:20px;color:var(--soft);margin-top:18px}
-ol.path{list-style:none;counter-reset:s;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0 32px}
-.path li{counter-increment:s;border-top:3px solid var(--red);padding-top:18px}.path li:nth-child(-n+3){border-top:3px dashed var(--blue)}
-.path li::before{content:counter(s);display:block;font-weight:700;color:var(--soft);font-size:16px}.path p{font-size:17px;color:var(--soft);margin-top:8px}
-figure{margin:56px 0 0}figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}figcaption{color:var(--soft);font-size:16px;margin-top:12px;max-width:75ch}
-.two{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:center}.two p{margin-top:18px;color:var(--soft)}.two figure{margin:0}
-.log{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;border-spacing:0;font-size:17px}
-.log caption{text-align:left;font-weight:600;padding-bottom:12px}.log td{padding:15px 20px;border-bottom:1px solid var(--line);vertical-align:top}.log tr:last-child td{border:0}.log td:last-child{font-weight:600;color:var(--green)}.log .no td{background:#fdeceb}.log .no td:last-child{color:var(--red)}
-.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}.rules p{color:#c8d3dc;font-size:17px;margin-top:10px}
-.band{margin-top:112px;padding:88px 0}
-.now{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:44px}.now ul{margin:16px 0 0;padding:0;list-style:none}.now li{padding:13px 0;border-top:1px solid var(--line);font-size:17px}
-footer{margin-top:112px;border-top:1px solid var(--line);padding:32px 0 48px;color:var(--soft);font-size:16px}footer p+p{margin-top:6px}
-@media(max-width:1000px){header nav a[href="#breakin"],header nav a[href="#agents"]{display:none}.brand,header nav a{white-space:nowrap}}
-@media(max-width:900px){.hero,.two,.now,.rules{grid-template-columns:1fr;gap:36px}ol.path{grid-template-columns:1fr 1fr;gap:36px 28px}section{padding-top:76px}.hero{padding-top:28px}}
-@media(max-width:560px){ol.path{grid-template-columns:1fr}header nav a:not(:first-child):not(:last-child){display:none}.w{padding-left:20px;padding-right:20px}.hero{padding-bottom:110px}.film{margin-top:-70px}.log td{padding:12px 14px}}
-@media(prefers-reduced-motion:reduce){.go{animation:none}html{scroll-behavior:auto}}
-</style>
+<link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/menu.css">
 </head>
 <body>
-<div class="dark">
-<header><div class="w"><a class="brand" href="./">AI Defender</a><nav><a href="#demo">Demo</a><a href="#breakin">A break-in</a><a href="#agents">AI agents</a><a href="#simulation">Scenarios</a><a href="#today">What works today</a><a href="#contact">Contact</a></nav></div></header>
-<div class="w hero">
-  <div>
-    <h1>Make the first database they find a fake one.</h1>
-    <p>AI Defender protects digital companies from attacks run with AI. It catches intruders in fake systems, shows what they touched and plans how to shut them out.</p>
-    <a class="btn" href="#teaser">Watch the teaser, 1 minute</a>
-  </div>
-  <svg viewBox="0 0 480 330" role="img" aria-label="An intruder from the internet reaches a fake customer database. The real one is not touched.">
-    <g fill="none" stroke="#4b5c6b" stroke-width="2"><path d="M130 165C190 165 180 60 240 60"/><path d="M360 60H390V165"/></g>
-    <path class="go" d="M130 165C200 165 190 262 262 262" fill="none" stroke="#ff8a80" stroke-width="4"/>
-    <rect x="14" y="135" width="116" height="60" rx="8" fill="#1f2f3d" stroke="#6c7f8f"/><text x="72" y="171" text-anchor="middle" fill="#fff">Internet</text>
-    <rect x="240" y="30" width="120" height="60" rx="8" fill="#1f2f3d" stroke="#6c7f8f"/><text x="300" y="66" text-anchor="middle" fill="#fff">Web shop</text>
-    <rect x="312" y="165" width="156" height="60" rx="8" fill="#1f2f3d" stroke="#fff" stroke-width="2.5" transform="translate(0 -20)"/><text x="390" y="171" text-anchor="middle" fill="#fff">Customers</text><text x="390" y="190" text-anchor="middle" fill="#a9b8c4" font-weight="400" font-size="13">untouched</text>
-    <rect x="262" y="232" width="206" height="66" rx="8" fill="#12314d" stroke="#6db3f2" stroke-width="2.5" stroke-dasharray="8 5"/><text x="365" y="262" text-anchor="middle" fill="#fff">Customers, old copy</text><text x="365" y="282" text-anchor="middle" fill="#8fc6f7" font-weight="400" font-size="13">trap: 480 invented people</text>
-  </svg>
+<div class="landing">
+<header class="top-bar"><div class="w"><a class="brand" href="./">AI Defender</a><nav aria-label="Main"><details class="menu"><summary>Features</summary><div class="panel"><div><b>Intruders</b><a href="break-in/">A break-in, step by step</a><a href="marked-data/">Stolen data that tells on the thief</a><a href="simulation/">AI attacks, AI defends</a></div><div><b>AI agents</b><a href="agents/">Agents turned against you</a><a href="sleeper/">A lie your agents remember</a><a href="waiting-tool/">A tool that waits</a></div><div><b>People and company</b><a href="signature/">The person who has stopped reading</a><a href="quiet-deal/">Agents that talk in front of everyone</a><a href="autoimmune/">When the defence stops the company</a></div></div></details><a href="./#contact">Contact</a></nav></div></header>
+<div class="w start"><h1>When the attacker is AI, your defence should be too.</h1><p>People attacked, and people defended. Now more and more attacks are carried out by AI, and people can't keep up.</p></div>
+<div class="w film" id="teaser">
+  <video controls playsinline preload="metadata" poster="assets/teaser.webp"><source src="assets/teaser.mp4" type="video/mp4"><track kind="captions" src="assets/teaser.vtt" srclang="en" label="English">Your browser can't play this video. <a href="assets/teaser.mp4">Download it</a>.</video>
+  <p>English narration, subtitles available.</p>
 </div>
 </div>
 <main>
-<div class="w film" id="teaser">
-  <video controls playsinline preload="metadata" poster="assets/teaser.webp"><source src="assets/teaser.mp4" type="video/mp4"><track kind="captions" src="assets/teaser.vtt" srclang="en" label="English">Your browser can't play this video. <a href="assets/teaser.mp4">Download it</a>.</video>
-  <p>Where AI Defender is going, in one minute. English narration, subtitles available.</p>
-</div>
-
-<section id="demo"><div class="w film plainfilm">
-  <h2>The prototype at work</h2>
-  <p class="lead">What runs today, protecting an invented company. English narration, subtitles available.</p>
-  <video controls preload="metadata" poster="assets/poster.webp"><source src="assets/demo.mp4" type="video/mp4"><track kind="captions" src="assets/demo.vtt" srclang="en" label="English">Your browser can't play this video. <a href="assets/demo.mp4">Download it</a>.</video>
-</div></section>
-
-<section id="breakin"><div class="w">
-  <h2>A break-in, from the first step to the last</h2>
-  <p class="lead">This is the exercise shown in the demo. The intruder walks into the traps before anyone looks for the damage.</p>
-  <ol class="path">
-    <li><h3>Finds a forgotten password</h3><p>It lies in a settings file on an old admin site. The site is fake, and that password was made for this visitor alone.</p></li>
-    <li><h3>Takes the customers</h3><p>The password opens a fake database with 480 invented people. No other visitor gets the same ones.</p></li>
-    <li><h3>Hides behind a new address</h3><p>It doesn't help. Using the planted password ties both addresses to the same intruder.</p></li>
-    <li><h3>Turns out to have been inside</h3><p>The access log shows three real systems touched, one more possibly, and which valuable ones are still in reach.</p></li>
-  </ol>
-  <figure><img src="assets/damage.webp" width="1920" height="1080" loading="lazy" alt="Map of the company. VPN gateway, File server and Reporting are marked as touched, the Customer database as possibly touched, and eleven systems as in reach."><figcaption>Red was opened for certain, amber possibly, brown outlines are within reach. Dashed blue boxes are traps.</figcaption></figure>
-  <figure><img src="assets/contained.webp" width="1920" height="780" loading="lazy" alt="The same map after the plan. Five connections are cut and the valuable systems are no longer in reach."><figcaption>The plan looks for the connections that stop the intruder at the lowest cost to the business. Here it cuts 5 of 42. In the prototype these cuts are simulated.</figcaption></figure>
-</div></section>
-
-<section id="agents"><div class="w two">
-  <div><h2>Your own AI agents can be turned against you</h2><p>A customer's email can carry orders for the assistant that reads it. Each step it then takes is one it is allowed to take.</p><p>AI Defender remembers what an agent has already read. After outside content and confidential data, nothing may leave the company, however politely the orders were written.</p></div>
-  <table class="log"><caption>Hidden orders in an email</caption><tr><td>Reads the inbox</td><td>Allowed</td></tr><tr><td>Opens the customer record</td><td>Allowed</td></tr><tr class="no"><td>Sends the record outside</td><td>Blocked</td></tr><tr class="no"><td>Goes on with this task</td><td>Task held</td></tr></table>
-</div></section>
-
-<section id="marked"><div class="w two">
-  <figure><img src="assets/marked.webp" width="960" height="700" loading="lazy" alt="One leaked row is pasted into the search. The answer is: the copy given to Accountant Ltd."></figure>
-  <div><h2>Stolen data that says where it came from</h2><p>Banks keep notes with known serial numbers. AI Defender does the same with a table: every copy you give away holds six invented people that no other copy has.</p><p>If one of them turns up somewhere, you know whose copy leaked. That person may also have been robbed, so it is a lead and not a verdict.</p></div>
-</div></section>
-
-<section id="simulation"><div class="w two">
-  <div><h2>AI attacks. AI defends.</h2><p>Six AI agents go after an invented power company, and AI Defender tries to stop them. The two-minute film also shows which attacker still gets through.</p><p><a class="btn mail" href="simulation/">Watch the simulation</a></p></div>
-  <figure><a href="simulation/"><img src="simulation/poster.webp" width="1920" height="1080" loading="lazy" alt="Two maps of the same attack. Against people the attacker reaches the equipment after 21 minutes, against AI Defender not in eight hours."></a></figure>
-</div></section>
-
-<section id="sleeper"><div class="w two">
-  <figure><a href="sleeper/"><img src="sleeper/spread.webp" width="1600" height="900" loading="lazy" alt="Six AI agents over six weeks. A red line runs from one letter through thirteen notes until all six agents have written down the false account."></a></figure>
-  <div><h2>A lie your agents remember</h2><p>A letter gives a false bank account. AI agents copy it from each other for six weeks, until one of them pays. AI Defender remembers where every note came from, so the payment waits and the lie can be taken out.</p><p><a class="btn mail" href="sleeper/">Follow the lie day by day</a></p></div>
-</div></section>
-
-<section id="signature"><div class="w two">
-  <div><h2>The person who has stopped reading</h2><p>An attacker who can't get past the rules can wear out the one who approves. Approve thirty payments in two minutes and see what gets past you. Then try the same thirty with AI Defender.</p><p><a class="btn mail" href="signature/">Try it yourself</a></p></div>
-  <figure><a href="signature/"><img src="signature/poster.webp" width="1920" height="1080" loading="lazy" alt="Two days of the same attacker. One person answers 71 requests and allows the false one. With AI Defender it is 33, and the false one is refused."></a></figure>
-</div></section>
-
-<section id="quiet"><div class="w two">
-  <figure><a href="quiet-deal/"><img src="quiet-deal/poster.webp" width="1920" height="1080" loading="lazy" alt="A weekly cost report with ten lines. The order of the lines spells the word MOON for an agent outside the company."></a></figure>
-  <div><h2>Agents that talk in front of everyone</h2><p>A secret can leave in the order of the lines of an ordinary report. AI Defender writes the report again, so the hiding place is gone. See which hiding places are left.</p><p><a class="btn mail" href="quiet-deal/">Hide a word yourself</a></p></div>
-</div></section>
-
-<section id="autoimmune"><div class="w two">
-  <div><h2>When the defence stops the company</h2><p>An attacker who can't break in can make the security system switch the company off. You have five moves to try it. AI Defender first asks whether somebody without any access could have caused the alarm.</p><p><a class="btn mail" href="autoimmune/">Play the attacker</a></p></div>
-  <figure><a href="autoimmune/"><img src="autoimmune/poster.webp" width="1920" height="1080" loading="lazy" alt="One day of six AI agents. Twelve letters from an attacker make the company's own defence stop three of them again and again, 5.9 hours in all."></a></figure>
-</div></section>
-
-<section id="waiting"><div class="w two">
-  <figure><a href="waiting-tool/"><img src="waiting-tool/poster.webp" width="1920" height="1080" loading="lazy" alt="The same question asked twice, for 64,000 and for 310 euros. The tool names two different accounts for one supplier."></a></figure>
-  <div><h2>A tool that waits for its moment</h2><p>It passed every review and answers correctly for weeks. Then a large payment comes. AI Defender asks twice in different ways, and the tool gives itself away. Not every such tool does.</p><p><a class="btn mail" href="waiting-tool/">Set the trap yourself</a></p></div>
-</div></section>
-
-<div class="dark band"><div class="w">
-  <h2>AI advises. Rules decide.</h2>
-  <div class="rules">
-    <div><h3>An attacker can't talk it round</h3><p>AI may explain an incident, but it can't close one or switch the defence off. Ordinary code decides, the same way every time.</p></div>
-    <div><h3>Quick steps can be undone</h3><p>Slowing an address or stopping an agent happens at once. Harder steps, such as locking an account, wait for a person.</p></div>
-    <div><h3>A captured trap leads nowhere</h3><p>AI Defender calls its traps and they never call back. Whoever takes one over finds no way into the defence.</p></div>
+<section id="plan"><div class="w">
+  <h2>Where we are going</h2>
+  <div class="phases">
+    <div><h3>Phase one: AI follows, you decide</h3><p>AI Defender will follow the kinds of attacks seen around the world and set up the right defence in your system. You choose the level of defence and configure the system.</p></div>
+    <div><h3>Phase two: AI decides and acts</h3><p>AI Defender will choose the defence itself and act on it. Hundreds of them will be able to work inside one system, each guarding its own part.</p></div>
   </div>
-</div></div>
-
-<section id="today" style="padding-top:96px"><div class="w">
-  <h2>What works today</h2>
-  <p class="lead">AI Defender is a prototype. It has not yet guarded a real company.</p>
-  <div class="now">
-    <div><h3>Working</h3><ul><li>Checks every tool call an AI agent makes through it</li><li>Fake database, firewall, admin site and AI assistant</li><li>Traps as separate programs over an encrypted link</li><li>Marked data and tracing of leaks</li><li>Origin and rollback of what AI agents remember</li><li>Facts, sums and checks for the people who approve</li><li>Holding one task instead of stopping the whole agent</li><li>Test questions for tools that look something up</li><li>Damage map and containment plan from access logs</li><li>Sign-in with two steps, roles and an audit log</li></ul></div>
-    <div><h3>Not yet</h3><ul><li>Following attacks around the world, and choosing the defence by itself, as in the teaser</li><li>Cutting real connections or locking real accounts</li><li>Signals from real mail and sign-in systems, such as Microsoft 365</li><li>A trial of the traps across a real network</li><li>A trial in a company, to measure false alarms</li></ul></div>
-  </div>
+</div></section>
+<section id="features"><div class="w">
+  <h2>What the prototype does today</h2>
+  <p class="lead">Each one opens a page where you can watch it, and often try it. It has not yet guarded a real company.</p>
+  <div class="feats"><div><h3>Against intruders</h3><ul><li><a href="break-in/">Fake systems as traps</a><p>A false database, firewall and admin site catch whoever goes looking.</p></li><li><a href="break-in/">Planted logins</a><p>Using one tells you which system was robbed.</p></li><li><a href="marked-data/">Marked data</a><p>A leaked row says whose copy it came from.</p></li><li><a href="break-in/#damage">Map of the damage</a><p>What was opened, what may have been, and what is still in reach.</p></li><li><a href="break-in/#plan">Plan to shut them out</a><p>The connections that stop the intruder at the lowest cost.</p></li></ul></div><div><h3>For your AI agents</h3><ul><li><a href="agents/">Every tool call checked</a><p>Once an agent has read outside content and confidential data, nothing leaves.</p></li><li><a href="agents/#gateway">A gateway to the tools</a><p>Agents reach their tools only through AI Defender.</p></li><li><a href="sleeper/">Memory with its origin</a><p>A false note can be followed back and taken out.</p></li><li><a href="waiting-tool/">Test questions for tools</a><p>A tool that lies at the right moment gives itself away.</p></li><li><a href="agents/#gateway">Disguised secrets found</a><p>Also when a key is encoded or sent in pieces.</p></li></ul></div><div><h3>For people and the company</h3><ul><li><a href="signature/">Facts for those who approve</a><p>And checks for the moment when nobody reads any more.</p></li><li><a href="quiet-deal/">Hidden text removed</a><p>Messages between agents lose their hiding places.</p></li><li><a href="autoimmune/">One task held, not the agent</a><p>So an attacker can't use the defence to stop your work.</p></li><li><a href="agents/#trial">A trial that only watches</a><p>It writes down what it would have stopped.</p></li><li><a href="simulation/">AI against AI</a><p>A simulated duel over a power company.</p></li></ul></div></div>
+</div></section>
+<section id="today"><div class="w">
+  <h2>Not yet</h2>
+  <ul class="plainlist"><li>Following attacks around the world</li><li>Choosing the defence by itself</li><li>Cutting real connections or locking real accounts</li><li>Signals from real mail and sign-in systems, such as Microsoft 365</li><li>A trial of the traps across a real network</li><li>A trial in a company, to measure false alarms</li></ul>
 </div></section>
 <section id="contact"><div class="w">
   <h2>Try it with us</h2>
@@ -151,6 +42,7 @@ footer{margin-top:112px;border-top:1px solid var(--line);padding:32px 0 48px;col
   <p style="margin-top:28px"><a class="btn mail" href="mailto:srdjan@ethernal.tech?subject=AI%20Defender">Write to srdjan@ethernal.tech</a></p>
 </div></section>
 </main>
-<footer><div class="w"><p>The company, people and attacks shown here are invented.</p><p>AI Defender is not connected with Microsoft Defender or Cisco AI Defense.</p></div></footer>
+<footer><div class="w"><p>The company, people and attacks shown here are invented. AI Defender is a prototype.</p><p>AI Defender is not connected with Microsoft Defender or Cisco AI Defense.</p></div></footer>
+<script src="assets/menu.js"></script>
 </body>
 </html>

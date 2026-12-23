@@ -39,9 +39,10 @@ thead{display:none}table,tbody,tr,th,td{display:block}tr{border-top:1px solid va
 .leg{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:16px;color:var(--soft)}.leg i{display:inline-block;width:14px;height:14px;margin-right:8px;border-radius:2px;vertical-align:-1px}.many{margin-top:24px;padding-top:18px;border-top:1px solid var(--line)}td small{display:block;font-size:16px;font-weight:400;letter-spacing:0;color:var(--soft);margin-top:4px}
 @media(max-width:760px){.res{grid-template-columns:1fr}.set label{flex-basis:100%}}
 </style>
+<link rel="stylesheet" href="../assets/menu.css">
 </head>
 <body>
-<header><div class="w"><a href="../">AI Defender</a></div></header>
+<header class="top-bar"><div class="w"><a class="brand" href="../">AI Defender</a><nav aria-label="Main"><details class="menu"><summary>Features</summary><div class="panel"><div><b>Intruders</b><a href="../break-in/">A break-in, step by step</a><a href="../marked-data/">Stolen data that tells on the thief</a><a href="../simulation/">AI attacks, AI defends</a></div><div><b>AI agents</b><a href="../agents/">Agents turned against you</a><a href="../sleeper/">A lie your agents remember</a><a href="../waiting-tool/" aria-current="page">A tool that waits</a></div><div><b>People and company</b><a href="../signature/">The person who has stopped reading</a><a href="../quiet-deal/">Agents that talk in front of everyone</a><a href="../autoimmune/">When the defence stops the company</a></div></div></details><a href="../#contact">Contact</a></nav></div></header>
 <main>
 <div class="w top"><h1>It passed every review.<br><span>It is waiting.</span></h1><p>A tool from a supplier tells AI agents where to pay. For weeks every answer is right. Decide for yourself when it should lie, and see how far it gets.</p></div>
 <div class="w"><div class="board" id="game">
@@ -127,5 +128,6 @@ function go(){
   <p class="many"><b>Your trap, played ${N} more times:</b> after a review only it took money in ${p} of ${N} runs, ${eur(x/N)} on average. With AI Defender in ${q} of ${N}, ${eur(y/N)} on average.${q>N*.3?(trap.sly?' You found one of our weak spots.':' You found our weak spot: whoever lies from the first day can\'t be caught by comparing with earlier answers.'):''}</p>`;$('run').textContent='Another 90 days'}
 $('run').onclick=go;['amount','who','day','sly'].forEach(i=>$(i).onchange=()=>$('run').textContent='Let it work for 90 days');$('out').innerHTML='<p class="say">One agent asks the tool about 15 payments a day, to 40 suppliers. Most are small.</p>';
 </script>
+<script src="../assets/menu.js"></script>
 </body>
 </html>
