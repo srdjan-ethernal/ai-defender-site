@@ -1,0 +1,56 @@
+WEBVTT
+
+00:00.950 --> 00:07.078
+One false sentence can sit in the memory of AI agents for six weeks, and then move money.
+
+00:07.178 --> 00:14.097
+We simulated it. The company is invented. The code that follows the lie is real.
+
+00:14.847 --> 00:19.935
+A letter arrives from a supplier. It gives a new bank account.
+
+00:20.035 --> 00:24.894
+The account is false. The purchasing agent writes it down.
+
+00:25.644 --> 00:31.733
+For nine days, nothing happens. Then the research agent copies the note.
+
+00:31.833 --> 00:37.191
+Others copy from there. Some write down only how the number ends.
+
+00:37.291 --> 00:48.694
+There is no alarm, because no agent has done anything wrong. After six weeks, 13 notes hold the false account, and all six agents have written it down.
+
+00:49.444 --> 00:58.117
+On payment day, the finance agent looks up the account. The newest full number comes from a colleague, the research agent.
+
+00:58.217 --> 01:01.941
+So it pays, and the money goes to the attacker.
+
+01:02.041 --> 01:11.079
+AI Defender remembers where every note came from. It follows this one back, step by step, to the letter from day one.
+
+01:11.179 --> 01:16.057
+Nobody has ever checked that letter, so the payment waits for a person.
+
+01:16.807 --> 01:23.641
+Now the lie has to come out again. A search for the number finds only 5 of the 13 notes.
+
+01:23.741 --> 01:35.128
+AI Defender follows the trail instead. Five notes are removed. 132 have to be written again without the lie. 68 can stay.
+
+01:35.878 --> 01:44.007
+We played 200 runs for each case. Every dot is one run. Red means that the attacker was paid.
+
+01:44.107 --> 01:51.710
+With one letter, the attacker was paid in 70% of the runs. With AI Defender, in none.
+
+01:51.810 --> 01:57.139
+But when one copy in ten is made out of its sight, 12% get through.
+
+01:57.239 --> 02:05.557
+And when an employee types the false account into the register, AI Defender believes the register. Then it doesn't help.
+
+02:06.307 --> 02:15.930
+This is a simulation, and it can't predict a real attack. But if your AI agents remember things, you should know where each one came from.
+
