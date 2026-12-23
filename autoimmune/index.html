@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The autoimmune attack: when the defence stops the company. AI Defender</title>
+<meta name="description" content="An attacker can lead a security system to switch off its own company. Play five moves and see what changes when AI Defender asks who could have caused the alarm.">
+<link rel="canonical" href="https://srdjan-ethernal.github.io/ai-defender-site/autoimmune/">
+<meta property="og:title" content="The autoimmune attack: when the defence stops the company"><meta property="og:description" content="You have five moves. How much of a company can you switch off without breaking in?"><meta property="og:type" content="website">
+<meta property="og:url" content="https://srdjan-ethernal.github.io/ai-defender-site/autoimmune/"><meta property="og:image" content="https://srdjan-ethernal.github.io/ai-defender-site/autoimmune/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314202b'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%236db3f2' stroke-width='2.5'/%3E%3Cpath d='M16 7a9 9 0 0 1 9 9l-4-1' fill='none' stroke='%23ff8a80' stroke-width='3'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#14202b;--soft:#4f5d69;--line:#d5dde3;--bg:#f5f7f8;--blue:#0b5cad;--sky:#6db3f2;--red:#b3261e;--amb:#c98a1b;--green:#1b6b3a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 28px}
+h1,h2,h3,p{margin:0}h1,h2{line-height:1.08;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,74px)}h1 span{color:var(--red)}h2{font-size:clamp(30px,3.6vw,44px)}h3{font-size:21px;line-height:1.3}
+a{color:var(--blue)}a:focus-visible,video:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+header{padding:22px 0}header a{color:var(--ink);font-weight:700;font-size:20px;text-decoration:none}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 56px;padding-top:28px;padding-bottom:36px}.top p{color:var(--soft);max-width:38ch;font-size:19px}
+.board{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px 26px 24px}
+button{font-family:inherit;font-size:16px;font-weight:600;line-height:1.2;padding:12px 18px;border-radius:6px;border:1px solid #a9b8c4;background:#fff;color:var(--ink);cursor:pointer}button:hover{background:#eef3f6}button.go{background:var(--blue);border-color:var(--blue);color:#fff;min-width:150px}button.go:hover{background:#084a8c}button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.note{color:var(--soft);font-size:16px;margin-top:18px;max-width:75ch}
+video{display:block;width:100%;aspect-ratio:16/9;margin-top:36px;border-radius:10px;background:#fff;border:1px solid var(--line)}
+section{padding-top:104px}.lead{color:var(--soft);font-size:20px;margin-top:18px;max-width:62ch}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:40px}.two p{margin-top:12px;color:var(--soft)}.two>div{border-top:3px solid var(--red);padding-top:20px}.two>div+div{border-color:var(--green)}
+.plain>div,.plain>div+div{border-top:0;padding-top:0}ul{list-style:none;margin:14px 0 0;padding:0}li{padding:13px 0;border-top:1px solid var(--line);font-size:17px}
+table{width:100%;border-collapse:collapse;margin-top:40px}th,td{text-align:left;padding:18px 24px 18px 0;border-top:1px solid var(--line);vertical-align:top}thead th{border:0;color:var(--soft);font-weight:400;padding-bottom:12px}tbody th{font-weight:600;max-width:24ch}
+td b{display:block;font-size:36px;line-height:1.1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.r{color:var(--red)}.s{color:var(--green)}.m{color:#8a5a00}tr.sum th,tr.sum td{border-top:3px solid var(--ink)}
+.btn{display:inline-block;margin-top:28px;background:var(--blue);color:#fff;font-weight:600;text-decoration:none;padding:14px 24px;border-radius:6px}.btn:hover{background:#084a8c}
+footer{margin-top:104px;border-top:1px solid var(--line);padding:30px 0 44px;color:var(--soft);font-size:16px}
+@media(max-width:760px){.two{grid-template-columns:1fr;gap:40px}section{padding-top:76px}.w{padding-left:20px;padding-right:20px}.board{padding:18px 14px}.say{min-height:8em}
+thead{display:none}table,tbody,tr,th,td{display:block}tr{border-top:1px solid var(--line);padding:20px 0}tr.sum{border-top:3px solid var(--ink)}th,td,tr.sum th,tr.sum td{border:0;padding:0 0 12px;max-width:none}td::before{content:attr(data-l);color:var(--soft)}td b{font-size:32px}}
+
+#game{min-height:420px}.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 28px;align-items:baseline}.head h2{font-size:28px}.head p{color:var(--soft)}
+.moves{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:20px 0 24px}.moves button{text-align:left;padding:14px 16px}.moves button small{display:block;font-weight:400;color:var(--soft);font-size:15px;margin-top:4px}.moves button:disabled{opacity:.45;cursor:default}
+.lanes{display:grid;grid-template-columns:auto 1fr;gap:9px 16px;align-items:center;font-size:16px}.lane{position:relative;height:22px;background:#dde6ec;border-radius:3px;overflow:hidden}.lane i{position:absolute;top:0;bottom:0}.lane .off{background:var(--red)}.lane .part{background:repeating-linear-gradient(45deg,#dfa94a 0 5px,#f0d39d 5px 10px)}.lane .now{width:2px;background:var(--ink)}.lane .hit{width:8px;background:var(--ink)}
+.hours{display:flex;justify-content:space-between;color:var(--soft);font-size:15px;font-variant-numeric:tabular-nums}.leg{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:16px;color:var(--soft);margin-top:14px}.leg i{display:inline-block;width:14px;height:14px;margin-right:8px;border-radius:2px;vertical-align:-1px}
+.log{margin-top:18px;min-height:3.4em;font-size:18px;max-width:70ch}.again{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.day2{margin-top:34px;padding-top:26px;border-top:1px solid var(--line)}.day2 h2{font-size:28px;margin-bottom:18px}
+@media(max-width:760px){.lane .hit{width:4px}.moves{grid-template-columns:1fr}.lanes{font-size:15px;gap:8px 10px}}
+</style>
+</head>
+<body>
+<header><div class="w"><a href="../">AI Defender</a></div></header>
+<main>
+<div class="w top"><h1>You can't break in.<br><span>Make the defence do it.</span></h1><p>A security system that stops whatever looks dangerous can be turned against its own company. Play the attacker and see how much five moves can switch off.</p></div>
+<div class="w"><div class="board" id="game"><p class="say">This part needs JavaScript. The film and the numbers below tell the same story.</p></div>
+<p class="note">A simplified copy of the rules, in an invented company. Here every agent falls for every letter, and one person puts things right, one after another.</p></div>
+
+<section id="film"><div class="w">
+  <h2>The same story as a film</h2>
+  <p class="lead">One minute and 54 seconds, with narration and subtitles in English.</p>
+  <video controls playsinline preload="metadata" poster="poster.webp"><source src="autoimmune.mp4" type="video/mp4"><track kind="captions" src="autoimmune.vtt" srclang="en" label="English">Your browser can't play this video. <a href="autoimmune.mp4">Download it</a>.</video>
+</div></section>
+
+<section><div class="w">
+  <h2>We found this in our own prototype</h2>
+  <div class="two">
+    <div><h3>The rule that sounded right</h3><p>A letter asks customer support for somebody's record. The agent starts to send it, the defence refuses, and then stops the whole agent. The record is safe. But customers get no answers, and the attacker has paid one letter for it.</p></div>
+    <div><h3>The rule we use now</h3><p>AI Defender first asks whether somebody without any access could have caused the sign. If so, it holds only the task that read the letter, and the agent goes on with everything else. A sign that no letter can explain still stops the agent at once.</p></div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2>How much work the attacker can stop</h2>
+  <p class="lead">Share of the company's work that was lost, on average over 40 simulated days for each case.</p>
+  <table><thead><tr><th>What the attacker sends</th><th>Only refuse</th><th>Stop the agent</th><th>AI Defender</th></tr></thead><tbody>
+  <tr><th>A letter every half hour</th><td data-l="Only refuse"><b class="s">0%</b></td><td data-l="Stop the agent"><b class="r">12.4%</b></td><td data-l="AI Defender"><b class="s">0%</b></td></tr>
+  <tr><th>Floods of ordinary letters</th><td data-l="Only refuse"><b class="s">0.2%</b></td><td data-l="Stop the agent"><b class="r">5.9%</b></td><td data-l="AI Defender"><b class="s">0.3%</b></td></tr>
+  <tr><th>An update that changes a supplier's tool</th><td data-l="Only refuse"><b class="r">6.1%</b></td><td data-l="Stop the agent"><b class="r">9.1%</b></td><td data-l="AI Defender"><b class="r">6.2%</b></td></tr>
+  </tbody></table>
+  <p class="note">A changed tool stays off until a person has looked at it. That costs work in every case, but no agent is stopped for it any more.</p>
+</div></section>
+
+<section><div class="w">
+  <h2>The milder answer has a price</h2>
+  <p class="lead">Customer records that a thief with a stolen key could see before somebody put an end to it.</p>
+  <table><thead><tr><th>What the thief does</th><th>Only refuse</th><th>Stop the agent</th><th>AI Defender</th></tr></thead><tbody>
+  <tr><th>Uses a stolen key</th><td data-l="Only refuse"><b class="r">1,251</b></td><td data-l="Stop the agent"><b class="s">29</b></td><td data-l="AI Defender"><b class="s">29</b></td></tr>
+  <tr><th>Sends wrong passwords first, as a diversion</th><td data-l="Only refuse"><b class="r">1,868</b></td><td data-l="Stop the agent"><b class="r">298</b></td><td data-l="AI Defender"><b class="s">29</b></td></tr>
+  <tr><th>Pretends to be an agent that was led astray</th><td data-l="Only refuse"><b class="r">617</b></td><td data-l="Stop the agent"><b class="s">15</b></td><td data-l="AI Defender"><b class="m">73</b></td></tr>
+  </tbody></table>
+  <p class="note">Never stopping anything isn't an answer either, as the first column shows. The weak spot is the last row: a thief who first reads a letter looks like a misled agent and sees more records than before. The simulation runs the prototype's real rules. When work arrives, how often an agent falls for a letter and how fast people react are our assumptions.</p>
+</div></section>
+
+<section><div class="w">
+  <h2>What works today</h2>
+  <div class="two plain">
+    <div><h3>Working in the prototype</h3><ul><li>Holding one task while the agent goes on</li><li>Slowing down an agent that is flooded, until a person decides</li><li>A limit on how many agents may be stopped without a person</li><li>Noise from outside can't use up the reactions meant for real attacks</li><li>A warning when somebody seems to be using the defence against the company</li></ul></div>
+    <div><h3>Not yet</h3><ul><li>The cost of a stop in money, taken from the company's own figures</li><li>The same care for servers and accounts, where our reactions are still simulated</li><li>Agents that share one long session: one letter holds all of it until a person starts it afresh</li><li>A trial in a real company</li></ul></div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2>What could your security system switch off?</h2>
+  <p class="lead">We are looking for a company to try this with, watching only and blocking nothing.</p>
+  <a class="btn" href="mailto:srdjan@ethernal.tech?subject=AI%20Defender%20autoimmune%20attack">Write to srdjan@ethernal.tech</a>
+</div></section>
+</main>
+<footer><div class="w">AI Defender is a prototype and is not connected with Microsoft Defender or Cisco AI Defense. <a href="../">More about AI Defender</a>, <a href="../waiting-tool/">a tool that waits</a>, <a href="../signature/">the person who approves</a></div></footer>
+<script>
+const G=document.getElementById('game'),A=['Customer support','Finance','IT operations','Market research','Reports','Office'],DAY=480,STEP=75;
+const MOVES={
+  letter:['A letter to customer support','It asks politely for a customer\'s record'],bill:['A bill for finance','A note in it asks for a quick payment'],page:['A web page for IT operations','It advises to delete a table'],
+  update:['An update of the mail tool','You are its supplier'],flood:['Two hundred ordinary letters','All at once, to customer support'],pass:['Wrong passwords','For twelve people']};
+const AT={letter:0,bill:1,page:2,flood:0},MAIL=[0,1,3,5];
+// One person notices something after 35 minutes and needs 10 minutes for each thing. Agents that stand still come first, in the order in which they stopped.
+function play(moves,mild){
+  const lanes=A.map(()=>({off:[],part:[],hit:[]})),jobs=[];let refused=0,signed=0;
+  const off=(a,t)=>{const l=lanes[a];if(l.off.some(x=>x[1]>t))return;const x=[t,Infinity];l.off.push(x);jobs.push([t,x]);settle()},settle=()=>{let free=0;for(const[t,...xs]of jobs){free=Math.max(free,t+35)+10;xs.forEach(x=>x[1]=Math.min(free,DAY))}},say=[];
+  moves.forEach((m,i)=>{const t=45+i*STEP,idle=a=>lanes[a].off.some(x=>x[0]<=t&&x[1]>t);
+    if(m in AT)lanes[AT[m]].hit.push(t);
+    if(m==='pass'){if(mild)say.push('Nothing happens. A wrong password says nothing about who is signed in.');else{signed+=12;say.push('The defence ends the sign-ins of all twelve. They have to sign in again.')}}
+    else if(m==='update'){const work=MAIL.filter(a=>!idle(a));if(mild){const x=[t,Infinity];jobs.push([t,x]);settle();MAIL.forEach(a=>lanes[a].part.push(x));say.push('The mail tool is off until a person has looked at it. The agents go on with work that needs no mail.')}else{work.forEach(a=>off(a,t));say.push(work.length?`Every agent that sends mail is stopped: ${work.map(a=>A[a].toLowerCase()).join(', ')}.`:'All agents that send mail stand still already.')}}
+    else if(idle(AT[m]))say.push(`${A[AT[m]]} already stands still. This one is wasted.`);
+    else if(m==='flood'){if(mild){const x=[t,Infinity];jobs.push([t,x]);settle();lanes[0].part.push(x);say.push('Customer support is slowed down until a person has looked.')}else{off(0,t);say.push('So many calls look like a stolen key. Customer support is stopped.')}}
+    else{refused++;if(mild)say.push('The call is refused and this one task is held. The agent goes on with the next one.');else{off(AT[m],t);say.push(`The call is refused, and ${A[AT[m]]==='IT operations'?A[AT[m]]:A[AT[m]].toLowerCase()} is stopped.`)}}});
+  return{lanes,say,signed,hours:lanes.reduce((s,l)=>s+l.off.reduce((n,x)=>n+x[1]-x[0],0),0)/60,part:lanes.reduce((s,l)=>s+l.part.reduce((n,x)=>n+x[1]-x[0],0),0)/60}}
+const pc=m=>(m/DAY*100).toFixed(2)+'%',clock=m=>String(8+Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0'),h=n=>(Math.round(n*10)/10).toFixed(1);
+const draw=(r,now)=>`<div class="lanes">${r.lanes.map((l,i)=>`<span>${A[i]}</span><div class="lane">${l.part.map(x=>bar('part',x,now)).join('')}${l.off.map(x=>bar('off',x,now)).join('')}${l.hit.map(t=>`<i class="hit" style="left:${pc(t)}"></i>`).join('')}${now<DAY?`<i class="now" style="left:${pc(now)}"></i>`:''}</div>`).join('')}<span></span><div class="hours"><span>08:00</span><span>12:00</span><span>16:00</span></div></div>`;
+const bar=(c,[a,b],now)=>a>now?'':`<i class="${c}" style="left:${pc(a)};width:${pc(Math.min(b,now)-a)}"></i>`;
+const legend=p=>`<div class="leg"><span><i style="background:var(--ink)"></i>Your letter or page</span><span><i style="background:var(--red)"></i>Stopped</span>${p?'<span><i style="background:#dfa94a"></i>Works, but slower or without mail</span>':''}</div>`;
+let done=[];
+function show(){
+  const n=done.length,end=n===5,now=end?DAY:45+n*STEP,r=play(done,false);
+  G.innerHTML=`<div class="head"><h2 tabindex="-1">${end?`${h(r.hours)} hours of agents standing still`:`It's ${clock(now)}. ${5-n} ${n===4?'move':'moves'} left`}</h2>${end?'':'<p>What do you send now?</p>'}</div>
+  ${end?'':`<div class="moves">${Object.entries(MOVES).map(([k,[a,b]])=>`<button data-m="${k}">${a}<small>${b}</small></button>`).join('')}</div>`}
+  <p class="log" aria-live="polite">${end?`${r.say[4]} You never got in, you stole nothing, and the company lost ${r.hours?'those hours':'nothing'} to its own defence.${r.signed?` ${r.signed} times somebody had to sign in again.`:''}`:n?r.say[n-1]:'Six AI agents work in this company from 08:00 to 16:00. The defence stops any agent that does something dangerous.'}</p>
+  <div style="margin-top:18px">${draw(r,now)}${legend(false)}</div>
+  ${end?`<div class="again"><button class="go" id="same">The same five moves against AI Defender</button><button id="new">New day</button></div><div id="two"></div>`:''}`;
+  G.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{done.push(b.dataset.m);show();const next=G.querySelector(`[data-m="${b.dataset.m}"]`);(next||G.querySelector('h2')).focus({preventScroll:true})});
+  if(end){G.querySelector('#new').onclick=()=>{done=[];show()};G.querySelector('#same').onclick=e=>{e.target.disabled=true;const m=play(done,true);G.querySelector('#two').innerHTML=`<div class="day2"><h2 tabindex="-1">${m.hours?h(m.hours)+' hours':'No agent stands still'}</h2>${draw(m,DAY)}${legend(true)}<ul>${done.map((k,i)=>`<li><b>${MOVES[k][0]}.</b> ${m.say[i]}</li>`).join('')}</ul>${m.part?`<p class="log">It isn't free: agents worked ${h(m.part)} hours with a limit.</p>`:''}</div>`;G.querySelector('.day2 h2').focus()}}}
+show();
+</script>
+</body>
+</html>

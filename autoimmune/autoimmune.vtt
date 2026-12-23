@@ -1,0 +1,47 @@
+WEBVTT
+
+00:00.950 --> 00:05.239
+What if an attacker could make your own defence switch off your company?
+
+00:05.339 --> 00:09.143
+No break-in. Just a polite letter.
+
+00:09.893 --> 00:15.326
+This is a company we invented. Six AI agents work here all day.
+
+00:15.426 --> 00:22.110
+A letter arrives. It asks for a customer's record, and the agent starts to send it.
+
+00:22.210 --> 00:29.143
+The defence sees the danger, refuses, and stops the agent. That sounds right.
+
+00:29.243 --> 00:37.896
+But now customers get no answers, and all it took was one letter. So the attacker sends the next one, and the next.
+
+00:37.996 --> 00:44.804
+By the evening, agents have stood still for almost six hours. Nobody ever broke in.
+
+00:45.554 --> 00:53.042
+This was our own rule. We found the problem in our prototype, measured it, and changed the rule.
+
+00:53.792 --> 01:00.606
+AI Defender now asks one thing first. Could somebody without any access have caused this?
+
+01:00.706 --> 01:07.594
+If so, it holds only the task that read the letter. The agent goes on with everything else.
+
+01:07.694 --> 01:14.493
+A stolen key is different. No letter explains it, so that agent is stopped at once.
+
+01:15.243 --> 01:23.901
+Here is the same day again, with the same 12 letters. None of them gets what it asks for, and no agent stops.
+
+01:24.651 --> 01:33.064
+We played 40 days for each case. The old rule lost 12% of the work. The new one lost nothing.
+
+01:33.164 --> 01:41.547
+But it has a price. A thief who pretends to be a misled agent now sees 73 records, instead of 15.
+
+01:42.297 --> 01:52.190
+The company is invented. The rules are the ones in our prototype. On our page you can play the attacker. You have five moves.
+

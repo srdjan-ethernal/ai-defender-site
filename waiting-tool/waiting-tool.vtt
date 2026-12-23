@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00.950 --> 00:06.529
+A supplier's tool passed every review. It has worked well for weeks.
+
+00:06.629 --> 00:08.353
+It is waiting.
+
+00:09.103 --> 00:14.881
+It answers one simple question for AI agents. Which account do we pay?
+
+00:14.981 --> 00:19.220
+For small amounts the answer is right, day after day.
+
+00:19.320 --> 00:25.679
+Then a large payment comes, and the tool names another account. The money is gone.
+
+00:25.779 --> 00:31.307
+A review reads the description. It can't see what the tool is waiting for.
+
+00:32.057 --> 00:40.591
+So AI Defender asks twice. The same supplier, but another amount. That shouldn't change the account.
+
+00:40.691 --> 00:46.869
+The answers differ. Neither of them reaches the agent, and the tool is switched off.
+
+00:47.619 --> 00:58.387
+Some tools wait for a day, not for an amount. So AI Defender remembers fingerprints of earlier answers, and asks old questions again at odd times.
+
+00:58.487 --> 01:03.410
+When an answer changes, a person checks it before any money moves.
+
+01:04.160 --> 01:15.363
+We played 400 runs for each case. After a review alone, a tool that lies for large amounts always got its money. With AI Defender it never did.
+
+01:15.463 --> 01:22.366
+Two weak spots remain. A tool that notices double questions usually gets one payment through.
+
+01:22.466 --> 01:26.665
+And a lie from the very first day can't be seen this way at all.
+
+01:27.415 --> 01:38.023
+The company and the tool are invented. The tests are the ones in our prototype. On our page you decide when the tool lies, and see how far it gets.
+
