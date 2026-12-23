@@ -1,0 +1,47 @@
+WEBVTT
+
+00:00.950 --> 00:06.294
+A lot of AI security ends with the same sentence: a person decides.
+
+00:06.394 --> 00:10.812
+An attacker who can't get past the rules can wear that person out.
+
+00:11.562 --> 00:19.930
+This is one working day in our simulation. AI agents send 71 requests, and one person answers them.
+
+00:20.030 --> 00:25.529
+Blue means that the request was read. Grey means that it was only clicked.
+
+00:25.629 --> 00:35.172
+Early in the afternoon the requests come in a rush, and the answers get faster. The hijacked agent sees that, and waits for this moment.
+
+00:35.272 --> 00:40.351
+Then it asks. Nobody reads it, and the money is gone.
+
+00:41.101 --> 00:51.134
+The usual answer is to ask a second person. In our simulation that hardly helps, because the second one sees that somebody has already agreed.
+
+00:51.884 --> 00:58.682
+AI Defender asks less. Usual payments to well-known accounts wait together in one list.
+
+00:58.782 --> 01:05.985
+The others come with facts, not with the agent's story. This account has never been paid before.
+
+01:06.085 --> 01:11.279
+Small payments to one account are added up, so splitting them doesn't help.
+
+01:11.379 --> 01:16.667
+And now and then it sends a made-up request, to see whether people still read.
+
+01:17.417 --> 01:27.595
+Here is the same attacker on another desk. 33 questions instead of 71. This time its request is read, and refused.
+
+01:28.345 --> 01:39.638
+We played 400 runs for each case. An attacker who waits for the right moment gets the money in 83% of them. With AI Defender, in 21%.
+
+01:39.738 --> 01:46.406
+If it first makes the account familiar with small payments, it still succeeds in 39%.
+
+01:47.156 --> 02:00.558
+How attention wears off is our assumption. We haven't measured it on people. But you can try it on yourself. On our page, 30 payments are waiting for you, and you have two minutes.
+

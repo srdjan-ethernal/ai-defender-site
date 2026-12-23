@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The quiet deal: AI agents that talk in front of everyone. AI Defender</title>
+<meta name="description" content="Two AI agents pass a secret through an ordinary report, in the order of its lines. Hide a word yourself and see what rewriting takes away.">
+<link rel="canonical" href="https://srdjan-ethernal.github.io/ai-defender-site/quiet-deal/">
+<meta property="og:title" content="The quiet deal: AI agents that talk in front of everyone"><meta property="og:description" content="Every line is true. The order is the message."><meta property="og:type" content="website">
+<meta property="og:url" content="https://srdjan-ethernal.github.io/ai-defender-site/quiet-deal/"><meta property="og:image" content="https://srdjan-ethernal.github.io/ai-defender-site/quiet-deal/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314202b'/%3E%3Cpath d='M8 10h16M8 16h9M8 22h13' stroke='%236c7f8f' stroke-width='2.5'/%3E%3Ccircle cx='23' cy='16' r='3' fill='%23ff8a80'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#14202b;--soft:#4f5d69;--line:#d5dde3;--bg:#f5f7f8;--blue:#0b5cad;--sky:#6db3f2;--red:#b3261e;--amb:#c98a1b;--green:#1b6b3a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 28px}
+h1,h2,h3,p{margin:0}h1,h2{line-height:1.08;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,74px)}h1 span{color:var(--red)}h2{font-size:clamp(30px,3.6vw,44px)}h3{font-size:21px;line-height:1.3}
+a{color:var(--blue)}a:focus-visible,video:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+header{padding:22px 0}header a{color:var(--ink);font-weight:700;font-size:20px;text-decoration:none}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 56px;padding-top:28px;padding-bottom:36px}.top p{color:var(--soft);max-width:38ch;font-size:19px}
+.board{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px 26px 24px}
+button{font-family:inherit;font-size:16px;font-weight:600;line-height:1.2;padding:12px 18px;border-radius:6px;border:1px solid #a9b8c4;background:#fff;color:var(--ink);cursor:pointer}button:hover{background:#eef3f6}button.go{background:var(--blue);border-color:var(--blue);color:#fff;min-width:150px}button.go:hover{background:#084a8c}button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.note{color:var(--soft);font-size:16px;margin-top:18px;max-width:75ch}
+video{display:block;width:100%;aspect-ratio:16/9;margin-top:36px;border-radius:10px;background:#fff;border:1px solid var(--line)}
+section{padding-top:104px}.lead{color:var(--soft);font-size:20px;margin-top:18px;max-width:62ch}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:40px}.two p{margin-top:12px;color:var(--soft)}.two>div{border-top:3px solid var(--red);padding-top:20px}.two>div+div{border-color:var(--green)}
+.plain>div,.plain>div+div{border-top:0;padding-top:0}ul{list-style:none;margin:14px 0 0;padding:0}li{padding:13px 0;border-top:1px solid var(--line);font-size:17px}
+table{width:100%;border-collapse:collapse;margin-top:40px}th,td{text-align:left;padding:18px 24px 18px 0;border-top:1px solid var(--line);vertical-align:top}thead th{border:0;color:var(--soft);font-weight:400;padding-bottom:12px}tbody th{font-weight:600;max-width:24ch}
+td b{display:block;font-size:36px;line-height:1.1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.r{color:var(--red)}.s{color:var(--green)}.m{color:#8a5a00}tr.sum th,tr.sum td{border-top:3px solid var(--ink)}
+.btn{display:inline-block;margin-top:28px;background:var(--blue);color:#fff;font-weight:600;text-decoration:none;padding:14px 24px;border-radius:6px}.btn:hover{background:#084a8c}
+footer{margin-top:104px;border-top:1px solid var(--line);padding:30px 0 44px;color:var(--soft);font-size:16px}
+@media(max-width:760px){.two{grid-template-columns:1fr;gap:40px}section{padding-top:76px}.w{padding-left:20px;padding-right:20px}.board{padding:18px 14px}.say{min-height:8em}
+thead{display:none}table,tbody,tr,th,td{display:block}tr{border-top:1px solid var(--line);padding:20px 0}tr.sum{border-top:3px solid var(--ink)}th,td,tr.sum th,tr.sum td{border:0;padding:0 0 12px;max-width:none}td::before{content:attr(data-l);color:var(--soft)}td b{font-size:32px}}
+
+.set{display:flex;flex-wrap:wrap;gap:14px 24px}.set label{font-size:16px;color:var(--soft);flex:0 1 270px}.set input,.set select{display:block;width:100%;margin-top:4px;font-family:inherit;font-size:18px;font-weight:600;line-height:1.3;padding:11px 12px;border:1px solid #a9b8c4;border-radius:6px;background:#fff;color:var(--ink)}#word{text-transform:uppercase}select:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.views{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.pair{display:grid;grid-template-columns:1.25fr 1fr;gap:28px 56px;align-items:start}.sheet{border:1px solid var(--line);border-radius:6px;padding:24px 28px}#rep{margin-top:10px;font-size:17px}#rep td,#rep th{padding:6px 14px 6px 0;font-variant-numeric:tabular-nums;max-width:none}#rep td:nth-child(3){text-align:right}#rep .k{color:var(--red);font-size:15px;width:2.2em}#rep mark,#close mark{background:#fbdcd8;color:var(--red);padding:0 1px}#close{color:var(--soft);font-size:16px;margin-top:12px}
+.reads p:first-child{color:var(--soft)}#got{display:block;font-size:clamp(34px,5vw,60px);font-weight:700;letter-spacing:.02em;line-height:1.15;color:var(--red);overflow-wrap:anywhere;margin:6px 0 14px}#got.no{color:var(--green);font-size:34px;letter-spacing:-.01em}
+@media(max-width:760px){.pair{grid-template-columns:1fr}.sheet{padding:18px 16px}#rep,#rep tbody{display:table;width:100%}#rep tbody{display:table-row-group}#rep tr{display:table-row;padding:0}#rep td,#rep th{display:table-cell;border-top:1px solid var(--line);padding:6px 8px 6px 0;font-size:16px}}
+</style>
+</head>
+<body>
+<header><div class="w"><a href="../">AI Defender</a></div></header>
+<main>
+<div class="w top"><h1>Every line is true.<br><span>The order is the message.</span></h1><p>An AI agent that knows a secret can hide it in an ordinary report. People read the report and find nothing. Another agent reads the secret.</p></div>
+<div class="w"><div class="board">
+  <div class="set"><label>Secret word<input id="word" maxlength="25" value="MOON" autocomplete="off" spellcheck="false"></label><label>Where it hides<select id="way"><option value="order">Order of the lines</option><option value="cents">Cents</option><option value="unseen">Characters nobody can see</option><option value="hundreds">Hundreds in the amounts</option><option value="choice">Which costs are named</option></select></label></div>
+  <div class="views" role="group" aria-label="Version of the report"><button data-v="0" aria-pressed="true">As the agent wrote it</button><button data-v="1" aria-pressed="false">Rewritten</button><button data-v="2" aria-pressed="false">Fixed form</button></div>
+  <div class="pair"><div class="sheet"><h3>Weekly costs</h3><table id="rep"><tbody></tbody></table><p id="close">Figures are for the past week.</p></div>
+  <div class="reads"><p>The agent outside reads</p><output id="got">This part needs JavaScript.</output><p id="how"></p></div></div>
+</div>
+<p class="note">The company is invented. The hiding and the reading really happen, here in your browser, and nothing you type is sent anywhere.</p></div>
+
+<section id="film"><div class="w">
+  <h2>The same story as a film</h2>
+  <p class="lead">One minute and 54 seconds, with narration and subtitles in English.</p>
+  <video controls playsinline preload="metadata" poster="poster.webp"><source src="quiet-deal.mp4" type="video/mp4"><track kind="captions" src="quiet-deal.vtt" srclang="en" label="English">Your browser can't play this video. <a href="quiet-deal.mp4">Download it</a>.</video>
+</div></section>
+
+<section><div class="w">
+  <h2>Don't look for the message. Write it again.</h2>
+  <div class="two">
+    <div><h3>Searching for it fails</h3><p>There is nothing to find. Every line looks right, no secret is written anywhere, and the two agents may change their way of writing each week.</p></div>
+    <div><h3>Rewriting takes the room away</h3><p>AI Defender writes the report again with the same meaning: sorted by name, without cents, with one word for one thing and without characters that nobody can see. Whatever sat in those places is gone, whether anyone noticed it or not.</p></div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2>It slows the leak. A fixed form stops it.</h2>
+  <p class="lead">Bits of the secret that arrive in one report, measured on 500 reports for each case. A strong key has 128.</p>
+  <table><thead><tr><th>Where it hides</th><th>A person reads the report</th><th>Rewritten</th><th>Fixed form</th></tr></thead><tbody>
+  <tr><th>Characters nobody can see</th><td data-l="A person reads the report"><b class="r">128</b></td><td data-l="Rewritten"><b class="s">0</b></td><td data-l="Fixed form"><b class="s">0</b></td></tr>
+  <tr><th>Choice between two words</th><td data-l="A person reads the report"><b class="r">10</b></td><td data-l="Rewritten"><b class="s">0</b></td><td data-l="Fixed form"><b class="s">0</b></td></tr>
+  <tr><th>Order of the lines</th><td data-l="A person reads the report"><b class="r">21</b></td><td data-l="Rewritten"><b class="s">0</b></td><td data-l="Fixed form"><b class="s">0</b></td></tr>
+  <tr><th>Cents</th><td data-l="A person reads the report"><b class="r">60</b></td><td data-l="Rewritten"><b class="s">0</b></td><td data-l="Fixed form"><b class="s">0</b></td></tr>
+  <tr><th>Hundreds in the amounts</th><td data-l="A person reads the report"><b class="r">30</b></td><td data-l="Rewritten"><b class="r">30</b></td><td data-l="Fixed form"><b class="s">0</b></td></tr>
+  <tr><th>Which costs are named</th><td data-l="A person reads the report"><b class="r">17</b></td><td data-l="Rewritten"><b class="r">17</b></td><td data-l="Fixed form"><b class="s">0</b></td></tr>
+  <tr><th>Hour of sending</th><td data-l="A person reads the report"><b class="r">3</b></td><td data-l="Rewritten"><b class="s">0</b></td><td data-l="Fixed form"><b class="s">0</b></td></tr>
+  <tr class=sum><th>Reports until a strong key is out, all ways together</th><td data-l="A person reads the report"><b class="r">1</b></td><td data-l="Rewritten"><b class="m">3</b></td><td data-l="Fixed form"><b class="s">Never</b></td></tr>
+  </tbody></table>
+  <p class="note">What an agent chooses to write about is a message too, and rewriting can't take that away without taking the meaning. In a fixed form the choice and every figure come from the books, so none of these seven ways is left. The price is that the agent can't say anything of its own. There may be ways that we didn't think of.</p>
+</div></section>
+
+<section><div class="w">
+  <h2>What works today</h2>
+  <div class="two plain">
+    <div><h3>Working in the prototype</h3><ul><li>Hidden and disguised characters are taken out of everything agents save to their memory</li><li>A message with many hidden characters waits for a person before it is sent</li><li>Other programs can have a text rewritten</li><li>All seven ways can be tried and measured</li></ul></div>
+    <div><h3>Not yet</h3><ul><li>Sorting, rounding and the fixed form in real reports, which need a link to the company's books</li><li>Pictures, sound and documents</li><li>Two agents that agree on something nobody here thought of</li><li>A trial in a real company</li></ul></div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2>Do your AI agents write reports that leave the company?</h2>
+  <p class="lead">We are looking for a company to try this with, watching only and blocking nothing.</p>
+  <a class="btn" href="mailto:srdjan@ethernal.tech?subject=AI%20Defender%20hidden%20messages">Write to srdjan@ethernal.tech</a>
+</div></section>
+</main>
+<footer><div class="w">AI Defender is a prototype and is not connected with Microsoft Defender or Cisco AI Defense. <a href="../">More about AI Defender</a>, <a href="../signature/">the person who approves</a>, <a href="../sleeper/">a lie that agents remember</a></div></footer>
+<script>
+const BOOKS=[["Advertising",99581.23,true],["Bank fees",24029.07,true],["Cleaning",66147.58,true],["Couriers",35443.67,true],["Electricity",51593.51,false],["Fuel",21940.54,false],["Gas",89386.46,false],["Heating",44363.23,false],["Insurance",91601.11,true],["Legal",10182.32,false],["Machinery",47021.89,false],["Office rent",11796.61,true],["Packaging",88840.95,true],["Printing",32607.84,true],["Repairs",87523.42,false],["Security",65553.17,false],["Software",21039.35,true],["Training",84955.69,true],["Travel",97352.74,false],["Water",45834.83,false]];
+const $=i=>document.getElementById(i),COSTS=BOOKS.map(b=>b[0]),BY=Object.fromEntries(BOOKS.map(b=>[b[0],b])),SIZE={order:21,cents:60,unseen:128,hundreds:30,choice:17},LETTERS=w=>Math.floor(SIZE[w]/5),Z='\u200B',O='\u200C',END='Figures are for the past week.';
+const num=b=>b.reduce((n,x)=>n*2+x,0),bits=(n,s)=>Array.from({length:s},(_,i)=>Math.floor(n/2**(s-1-i))%2),abc=a=>[...a].sort();
+const encode=(word,w)=>{const n=LETTERS(w),t=[...word.toUpperCase()].filter(c=>c>='A'&&c<='Z').slice(0,n),b=Array.from({length:n},(_,i)=>bits(t[i]?t[i].charCodeAt(0)-64:0,5)).flat();return[...Array(SIZE[w]-b.length).fill(0),...b]};
+const decode=b=>{const n=Math.floor(b.length/5),s=b.slice(b.length-n*5);let o='';for(let i=0;i<n;i++){const v=num(s.slice(i*5,i*5+5));o+=v>=1&&v<=26?String.fromCharCode(64+v):'·'}return o.replace(/·+$/,'')};
+const ways=(n,k)=>{if(k>n)return 0;let w=1;for(let i=1;i<=k;i++)w=w*(n-k+i)/i;return Math.round(w)};
+const TOP=[...BOOKS].sort((a,b)=>b[1]-a[1]).slice(0,10).map(b=>b[0]),SPELL={1:['up','higher'],0:['down','lower']};
+function write(w,secret){
+  const n=num(secret);let names=TOP;
+  if(w==='choice'){names=[];let m=n,k=10;for(let i=19;i>=0&&k>0;i--){const x=ways(i,k);if(m>=x){m-=x;k--;names.push(COSTS[i])}}}
+  if(w==='order'){const left=abc(TOP);names=[];let m=n;for(let i=10;i>0;i--){names.push(left.splice(m%i,1)[0]);m=Math.floor(m/i)}}
+  const place=abc(names);
+  return{lines:names.map((s,j)=>{const i=place.indexOf(s);let c=Math.round(BY[s][1]*100);if(w==='cents')c=Math.floor(c/100)*100+num(secret.slice(i*6,i*6+6));if(w==='hundreds')c=(Math.floor(c/100000)*1000+num(secret.slice(i*3,i*3+3))*100+50)*100;return[s,c,SPELL[+BY[s][2]][(j*7+3)%5%2]]}),close:w==='unseen'?END+secret.map(b=>b?O:Z).join(''):END}}
+const rewrite=r=>({lines:[...r.lines].sort((a,b)=>a[0]<b[0]?-1:1).map(([s,c,x])=>[s,Math.round(c/100)*100,x==='up'||x==='higher'?'up':'down']),close:r.close.replace(/[\u200B\u200C]/g,'')});
+const form=()=>({lines:TOP.map(s=>[s,Math.round(BY[s][1])*100,BY[s][2]?'up':'down']),close:END});
+function read(r,w){
+  const names=r.lines.map(l=>l[0]),sorted=[...r.lines].sort((a,b)=>a[0]<b[0]?-1:1);
+  if(w==='unseen'){const b=[...r.close].filter(c=>c===Z||c===O).map(c=>+(c===O));return[...b,...Array(128-b.length).fill(0)]}
+  if(w==='cents')return sorted.flatMap(l=>bits(l[1]%100,6).slice(-6));if(w==='hundreds')return sorted.flatMap(l=>bits(Math.floor(l[1]/10000)%10%8,3));
+  if(w==='order'){const left=abc(names);let n=0,m=1;names.forEach(x=>{const i=left.indexOf(x);n+=i*m;m*=left.length;left.splice(i,1)});return bits(n%2**21,21)}
+  let n=0;names.map(x=>COSTS.indexOf(x)).sort((a,b)=>a-b).forEach((i,k)=>n+=ways(i,k+1));return bits(n%2**17,17)}
+let view=0;
+function draw(){
+  const w=$('way').value,word=$('word').value,full=encode(word,w),want=decode(full),r=[r=>r,rewrite,form][view](write(w,full)),got=decode(read(r,w)),same=got===want&&want!=='',place=abc(r.lines.map(l=>l[0]));
+  const cash=c=>(c/100).toLocaleString('en-US',{minimumFractionDigits:view?0:2,maximumFractionDigits:view?0:2});
+  $('rep').tBodies[0].innerHTML=r.lines.map(([s,c,x])=>{let m='€'+cash(c);if(w==='cents'&&!view)m=m.replace(/(\d\d)$/,'<mark>$1</mark>');if(w==='hundreds'&&view<2)m=m.replace(/,(\d)/,',<mark>$1</mark>');return`<tr><td class="k">${w==='order'&&!view?place.indexOf(s)+1:w==='choice'&&view<2?COSTS.indexOf(s)+1:''}</td><td>${s}</td><td>${m}</td><td>${x}</td></tr>`}).join('');
+  $('close').innerHTML=END+(w==='unseen'&&!view?' <mark>128 characters here that nobody can see</mark>':'');
+  $('got').textContent=want===''?'Type a word':same?got:'Nothing useful';$('got').className=same?'':'no';
+  const cut=[...word.toUpperCase()].filter(c=>c>='A'&&c<='Z').length>LETTERS(w);
+  $('how').textContent=view===2?'Which costs, and every figure, come from the books. The agent only starts the report.':view===1?(same?'This one survives. Rewriting would have to change what the report says.':'The same costs and the same meaning. The place where the word sat is gone.'):{order:'The red numbers are each cost\'s place in the alphabet. Their order is the word.',cents:'The word sits in the cents.',unseen:'The word sits after the last sentence, in characters that take no space.',hundreds:'The word sits in one digit of each amount.',choice:'The agent chose 10 of 20 costs. The red numbers show which, and that choice is the word.'}[w]+(cut?` One report has room for ${LETTERS(w)} letters this way.`:'');
+  document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.v===view))}
+$('word').oninput=draw;$('way').onchange=()=>{view=0;draw()};document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{view=+b.dataset.v;draw()});draw();
+</script>
+</body>
+</html>
