@@ -39,3 +39,14 @@ footer{margin-top:112px;border-top:1px solid var(--line);padding:32px 0 48px;col
 .refs{list-style:none;padding:0;margin:28px 0 0;display:flex;flex-wrap:wrap;gap:20px}.refs li{display:flex;align-items:center;gap:18px;background:#fff;border:1px solid #d9e0e5;border-radius:12px;padding:14px 32px 14px 14px;margin:0}.refs img{width:84px;height:84px;display:block}.refs b{display:block;font-size:1.3rem;line-height:1.3}.refs span{color:#53636f}
 .slots{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center;background:var(--ink);color:#fff;border-radius:14px;padding:44px 48px;margin-top:40px}.slots p,.pagehead .slots p{color:#c8d3dc;font-size:18px;margin:10px 0 0;max-width:46ch}.slots .when,.pagehead .slots .when{color:#fff;font-weight:600;font-size:20px;margin:0}.slots .left,.pagehead .slots .left{color:#fff;font-size:clamp(34px,4.4vw,54px);font-weight:700;line-height:1.1;letter-spacing:-.02em;margin-top:14px}.slots .left b{color:#ffc247;font-size:1.7em;line-height:1}.slots h3{font-size:24px}.slots .btn{margin-top:24px}@media(max-width:900px){.slots{grid-template-columns:1fr;gap:28px;padding:32px 26px}}
 .feats.four{grid-template-columns:1fr 1fr;gap:56px 64px}@media(max-width:760px){.feats.four{grid-template-columns:1fr;gap:40px}}
+.tally{display:grid;grid-template-columns:1fr 1fr;gap:12px 56px;background:var(--ink);color:#fff;border-radius:14px;padding:44px 48px}
+.tally .big{font-size:clamp(24px,2.6vw,32px);font-weight:600;margin:0}
+.tally .big b{display:block;font-size:clamp(84px,11vw,140px);line-height:1;letter-spacing:-.04em}
+.tally .gold{color:#ffc247}
+.tally ul{grid-column:1/-1;list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:20px 56px}
+.tally li a{display:block;color:#fff;font-weight:600;font-size:19px}
+.tally li span,.tally .basis{color:#c8d3dc;font-size:17px;line-height:1.5}
+.tally .basis{grid-column:1/-1;margin:20px 0 0;max-width:78ch}
+.tally .basis a{color:#fff}
+.uniq{display:inline-block;margin-left:8px;padding:1px 9px;border-radius:99px;background:#ffc247;color:#10202c;font-size:14px;font-weight:600;vertical-align:2px}
+@media(max-width:800px){.tally{padding:32px 26px;gap:12px 20px}.tally ul{grid-template-columns:1fr}}
