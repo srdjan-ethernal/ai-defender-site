@@ -5,7 +5,8 @@ The public page at https://srdjan-ethernal.github.io/ai-defender-site/. GitHub P
 - `break-in/`: the traps, the damage and the plan, with the demo film
 - `agents/`: orders hidden in a letter, the gateway and the trial
 - `marked-data/`: marked copies of a table
-- `assets/site.css`: styles of the four pages above and of `world/`; `assets/menu.css` and `assets/menu.js`: the menu of every page. A new page goes into the menu of all thirteen
+- `meeting-places/`, `probing/`, `limits/`, `invented-company/`, `questions/`, `relay/`, `invented-names/`, `vault/`, `almost-right/`, `only-a-test/`, `empty-office/`: one defence each, with a short film. They, the menu of every page and the list on the landing page are written by a script in the private repository (`docs/site/pages.py`), so change them there
+- `assets/site.css`: the common styles; `assets/film.css`: the pages with a short film; `assets/menu.css` and `assets/menu.js`: the menu of every page
 - `simulation/`: AI against AI, with the film
 - `sleeper/`: a lie that agents remember; the data of one simulated run is inside the page
 - `signature/`: the person who approves, with thirty payments to try; nothing is sent anywhere
