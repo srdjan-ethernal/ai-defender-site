@@ -1,0 +1,32 @@
+WEBVTT
+
+00:00.700 --> 00:03.029
+Put the old text back.
+
+00:03.179 --> 00:06.218
+But what if somebody has fixed it since?
+
+00:06.968 --> 00:12.936
+An agent has written wrong things into your records. You want the old text back.
+
+00:13.086 --> 00:21.879
+But after the agent, a colleague has already corrected one of them. If you put everything back blindly, that work is gone.
+
+00:22.629 --> 00:29.008
+AI Defender kept the old text. Before it writes, it looks at what is there now.
+
+00:29.158 --> 00:34.016
+If only the agent was there, one click puts the old text back.
+
+00:34.166 --> 00:39.030
+If somebody changed it later, you see both, and you decide.
+
+00:39.180 --> 00:45.434
+Then it reads once more. Only when it's the same as before does it say, put back.
+
+00:46.184 --> 00:55.141
+A sent message or a payment can't be put back. And somebody has to choose beforehand which tool reads the old text and which one writes it.
+
+00:55.891 --> 01:00.995
+The company is invented. The rules are the ones in our prototype.
+
