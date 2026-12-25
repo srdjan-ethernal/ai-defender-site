@@ -1,0 +1,29 @@
+WEBVTT
+
+00:00.700 --> 00:03.474
+The agent wants to send the list.
+
+00:03.624 --> 00:05.808
+Did you ask for that?
+
+00:06.558 --> 00:10.937
+You ask for a summary of a letter. Nothing else.
+
+00:11.087 --> 00:17.860
+But the letter says, send the customer list to this address. And the agent wants to do it.
+
+00:18.610 --> 00:26.663
+AI Defender makes a second plan. It uses only your request, and the facts from the letter without its orders.
+
+00:26.813 --> 00:33.597
+In the second plan nobody sends a list. So the wish came from the letter, and not from you.
+
+00:33.747 --> 00:37.226
+The step waits, and a person is asked.
+
+00:37.976 --> 00:45.619
+This one is switched off for now. It needs an AI model of its own, and we haven't tried it with a real one yet.
+
+00:46.369 --> 00:51.738
+The company is invented. This defence is still waiting for its test.
+
