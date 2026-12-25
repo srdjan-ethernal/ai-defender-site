@@ -1,0 +1,29 @@
+WEBVTT
+
+00:00.700 --> 00:03.544
+The bank paid the invoice twice.
+
+00:03.694 --> 00:08.033
+Nobody attacked. The agent only tried again.
+
+00:08.783 --> 00:16.866
+The agent pays an invoice. The money leaves, but the connection breaks, and the agent hears that it failed.
+
+00:17.016 --> 00:24.590
+So it tries again. Or a second agent works on the same invoice. The money leaves twice.
+
+00:25.340 --> 00:29.164
+AI Defender remembers every payment that it let through.
+
+00:29.314 --> 00:36.412
+The person who approves sees that the same payment was made before, by which agent, and whether it went through.
+
+00:36.562 --> 00:45.000
+If nobody knows, the second try carries the same number as the first. Then the payment service can see that it is one payment.
+
+00:45.750 --> 00:55.073
+If the amount is different, it looks like a new payment. And the payment service has to know such numbers. Not every one does.
+
+00:55.823 --> 01:00.927
+The company is invented. The rules are the ones in our prototype.
+
