@@ -1,5 +1,5 @@
 # AI Defender website
-The public page at https://srdjan-ethernal.github.io/ai-defender-site/. GitHub Pages serves the `main` branch as it is; there is no build step.
+The public page at https://aidefender.dev/. GitHub Pages serves the `main` branch as it is; there is no build step.
 
 - `index.html`: the landing page with the teaser and the list of all features
 - `break-in/`: the traps, the damage and the plan, with the demo film
