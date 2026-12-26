@@ -1,0 +1,35 @@
+WEBVTT
+
+00:00.700 --> 00:02.884
+The agent is stopped.
+
+00:03.034 --> 00:05.468
+But what had it already done?
+
+00:06.218 --> 00:16.201
+Somebody took over one of your agents. You stop it. But before that it sent a letter, paid an invoice and changed a customer's record.
+
+00:16.351 --> 00:19.660
+Stopping the agent takes none of that back.
+
+00:20.410 --> 00:24.334
+AI Defender lists what the agent did in that task.
+
+00:24.484 --> 00:31.228
+For each thing a person decides. It was meant, it was corrected, or it stays.
+
+00:31.378 --> 00:37.386
+Then AI Defender asks its own rules. Would the same step go through again today?
+
+00:37.536 --> 00:47.154
+And if the attacker changes it a little? Another address, half of the amount, another agent. You see what would still get through.
+
+00:47.304 --> 00:50.803
+Nothing is really sent or paid while it asks.
+
+00:51.553 --> 00:57.782
+It lists only what went through AI Defender. And an attacker may think of something else.
+
+00:58.532 --> 01:03.635
+The company is invented. The rules are the ones in our prototype.
+
