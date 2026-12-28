@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# ChatGPT search
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://aidefender.dev/sitemap.xml
