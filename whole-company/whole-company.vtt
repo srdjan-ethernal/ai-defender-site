@@ -1,47 +1,47 @@
 WEBVTT
 
-00:00.700 --> 00:03.414
+00:00.700 --> 00:02.798
 An attacker needs one open door.
 
-00:03.564 --> 00:06.593
+00:02.948 --> 00:05.021
 How many doors does your company have?
 
-00:07.343 --> 00:15.901
+00:05.771 --> 00:12.468
 Servers at Amazon and at Microsoft. Websites where customers sign in. Apps on thousands of phones.
 
-00:16.051 --> 00:26.664
+00:12.618 --> 00:20.758
 Each one has its own log, and its own alarms. But an AI that attacks doesn't stay in one place. It tries them all, at the same time.
 
-00:26.814 --> 00:32.258
+00:20.908 --> 00:24.792
 In each log you see one small thing. Nobody sees the whole attack.
 
-00:33.008 --> 00:38.722
+00:25.542 --> 00:30.236
 This is our vision. One AI Defender over everything that the company has.
 
-00:38.872 --> 00:47.220
+00:30.386 --> 00:37.638
 In the cloud, it notices when somebody switches off the records, makes a new key, or opens a store of data to the world.
 
-00:47.370 --> 00:54.888
+00:37.788 --> 00:44.445
 On the websites, it notices when a program tries one address after another, or one password after another.
 
-00:55.038 --> 00:59.896
+00:44.595 --> 00:48.645
 In the apps, it notices when somebody only pretends to be the app.
 
-01:00.646 --> 01:10.690
+00:49.395 --> 00:56.648
 And it puts the small things together. The same address, the same account, the same hour. That is one attack, and one alarm.
 
-01:11.440 --> 01:18.738
+00:57.398 --> 01:03.069
 It also tests itself. It sends a harmless sign to every door, and checks whether it was seen.
 
-01:18.888 --> 01:23.437
+01:03.219 --> 01:06.675
 If a door stays silent, you know it before an attacker does.
 
-01:24.187 --> 01:30.080
+01:07.425 --> 01:11.612
 This is a vision, and not yet a finished product. We are working on it now.
 
-01:30.230 --> 01:36.219
+01:11.762 --> 01:16.443
 Parts of it already run in our prototype. No real company is connected yet.
 
-01:36.969 --> 01:42.088
+01:17.193 --> 01:20.598
 Every door, watched and tested. That is where we are going.
 

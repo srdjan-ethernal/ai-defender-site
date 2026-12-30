@@ -1,29 +1,29 @@
 WEBVTT
 
-00:00.700 --> 00:03.064
+00:00.700 --> 00:02.142
 Many wrong passwords.
 
-00:03.214 --> 00:05.203
+00:02.292 --> 00:03.573
 And then a right one.
 
-00:05.953 --> 00:13.167
+00:04.323 --> 00:09.931
 Somebody is guessing. Your log fills up with failed sign-ins, and everybody looks at those.
 
-00:13.317 --> 00:16.081
+00:10.081 --> 00:11.955
 But the failed ones did no harm.
 
-00:16.831 --> 00:23.659
+00:12.705 --> 00:17.800
 AI Defender looks for the one that worked. After many wrong ones, from the same address.
 
-00:23.809 --> 00:28.043
+00:17.950 --> 00:20.993
 You see which account it was, and which system it opened.
 
-00:28.193 --> 00:30.722
+00:21.143 --> 00:23.061
 And that is where you begin to look.
 
-00:31.472 --> 00:37.285
+00:23.811 --> 00:28.803
 If every attempt comes from another address, this rule doesn't see that they belong together.
 
-00:38.035 --> 00:43.139
+00:29.553 --> 00:33.488
 The company is invented. The rules are the ones in our prototype.
 

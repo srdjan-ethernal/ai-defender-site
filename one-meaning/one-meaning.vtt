@@ -1,29 +1,29 @@
 WEBVTT
 
-00:00.700 --> 00:03.224
+00:00.700 --> 00:02.359
 You approved fifty euros.
 
-00:03.374 --> 00:06.163
+00:02.509 --> 00:04.523
 The bank received five thousand.
 
-00:06.913 --> 00:11.007
+00:05.273 --> 00:07.938
 The agent sends a number. Five thousand.
 
-00:11.157 --> 00:19.870
+00:08.088 --> 00:15.372
 One program reads five thousand cents. Another one reads five thousand euros. Both are sure that they are right.
 
-00:20.620 --> 00:25.429
+00:16.122 --> 00:20.664
 In AI Defender you say once how each payment tool writes its amounts.
 
-00:25.579 --> 00:31.843
+00:20.814 --> 00:25.898
 From then on everybody sees the same payment. The rules, the person, and the tool.
 
-00:31.993 --> 00:36.072
+00:26.048 --> 00:28.908
 If something can be read in two ways, it isn't sent.
 
-00:36.822 --> 00:45.655
+00:29.658 --> 00:36.844
 Somebody has to describe each tool first, and correctly. Until then the amount is a guess, and the person is told so.
 
-00:46.405 --> 00:51.509
+00:37.594 --> 00:41.529
 The company is invented. The rules are the ones in our prototype.
 

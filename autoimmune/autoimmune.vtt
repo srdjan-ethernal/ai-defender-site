@@ -1,47 +1,47 @@
 WEBVTT
 
-00:00.950 --> 00:05.239
+00:00.950 --> 00:04.563
 What if an attacker could make your own defence switch off your company?
 
-00:05.339 --> 00:09.143
+00:04.663 --> 00:06.979
 No break-in. Just a polite letter.
 
-00:09.893 --> 00:15.326
+00:07.729 --> 00:12.128
 This is a company we invented. Six AI agents work here all day.
 
-00:15.426 --> 00:22.110
+00:12.228 --> 00:17.370
 A letter arrives. It asks for a customer's record, and the agent starts to send it.
 
-00:22.210 --> 00:29.143
+00:17.470 --> 00:22.399
 The defence sees the danger, refuses, and stops the agent. That sounds right.
 
-00:29.243 --> 00:37.896
+00:22.499 --> 00:29.407
 But now customers get no answers, and all it took was one letter. So the attacker sends the next one, and the next.
 
-00:37.996 --> 00:44.804
+00:29.507 --> 00:34.660
 By the evening, agents have stood still for almost six hours. Nobody ever broke in.
 
-00:45.554 --> 00:53.042
+00:35.410 --> 00:40.770
 This was our own rule. We found the problem in our prototype, measured it, and changed the rule.
 
-00:53.792 --> 01:00.606
+00:41.520 --> 00:47.250
 AI Defender now asks one thing first. Could somebody without any access have caused this?
 
-01:00.706 --> 01:07.594
+00:47.350 --> 00:52.876
 If so, it holds only the task that read the letter. The agent goes on with everything else.
 
-01:07.694 --> 01:14.493
+00:52.976 --> 00:58.352
 A stolen key is different. No letter explains it, so that agent is stopped at once.
 
-01:15.243 --> 01:23.901
+00:59.102 --> 01:05.922
 Here is the same day again, with the same 12 letters. None of them gets what it asks for, and no agent stops.
 
-01:24.651 --> 01:33.064
+01:06.672 --> 01:12.837
 We played 40 days for each case. The old rule lost 12% of the work. The new one lost nothing.
 
-01:33.164 --> 01:41.547
+01:12.937 --> 01:20.198
 But it has a price. A thief who pretends to be a misled agent now sees 73 records, instead of 15.
 
-01:42.297 --> 01:52.190
+01:20.948 --> 01:28.608
 The company is invented. The rules are the ones in our prototype. On our page you can play the attacker. You have five moves.
 

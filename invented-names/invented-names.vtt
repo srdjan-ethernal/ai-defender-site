@@ -1,32 +1,32 @@
 WEBVTT
 
-00:00.700 --> 00:02.984
+00:00.700 --> 00:02.338
 An AI made up a name.
 
-00:03.134 --> 00:05.498
+00:02.488 --> 00:04.003
 Somebody registered it.
 
-00:06.248 --> 00:12.506
+00:04.753 --> 00:09.883
 An agent needs a ready-made piece of software. It remembers a name that sounds right.
 
-00:12.656 --> 00:20.080
+00:10.033 --> 00:16.048
 That package never existed. But attackers know which names models invent, and publish them first.
 
-00:20.230 --> 00:23.674
+00:16.198 --> 00:18.618
 One command, and their code is inside.
 
-00:24.424 --> 00:28.572
+00:19.368 --> 00:23.070
 With AI Defender a person allows every new package once.
 
-00:28.722 --> 00:33.681
+00:23.220 --> 00:27.166
 If its name could be taken for a known one, the person sees for which.
 
-00:33.831 --> 00:40.789
+00:27.316 --> 00:33.098
 Addresses are treated the same way. A letter to one that looks almost like yours waits for a person.
 
-00:41.539 --> 00:48.698
+00:33.848 --> 00:39.332
 It reads the commands that the agent gives. What a package fetches by itself, it doesn't see.
 
-00:49.448 --> 00:54.551
+00:40.082 --> 00:44.016
 The company is invented. The rules are the ones in our prototype.
 

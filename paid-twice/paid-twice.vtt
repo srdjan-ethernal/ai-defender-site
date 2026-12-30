@@ -1,29 +1,29 @@
 WEBVTT
 
-00:00.700 --> 00:03.544
+00:00.700 --> 00:02.545
 The bank paid the invoice twice.
 
-00:03.694 --> 00:08.033
+00:02.695 --> 00:05.626
 Nobody attacked. The agent only tried again.
 
-00:08.783 --> 00:16.866
+00:06.376 --> 00:12.516
 The agent pays an invoice. The money leaves, but the connection breaks, and the agent hears that it failed.
 
-00:17.016 --> 00:24.590
+00:12.666 --> 00:18.256
 So it tries again. Or a second agent works on the same invoice. The money leaves twice.
 
-00:25.340 --> 00:29.164
+00:19.006 --> 00:22.325
 AI Defender remembers every payment that it let through.
 
-00:29.314 --> 00:36.412
+00:22.475 --> 00:28.736
 The person who approves sees that the same payment was made before, by which agent, and whether it went through.
 
-00:36.562 --> 00:45.000
+00:28.886 --> 00:36.396
 If nobody knows, the second try carries the same number as the first. Then the payment service can see that it is one payment.
 
-00:45.750 --> 00:55.073
+00:37.146 --> 00:44.549
 If the amount is different, it looks like a new payment. And the payment service has to know such numbers. Not every one does.
 
-00:55.823 --> 01:00.927
+00:45.299 --> 00:49.233
 The company is invented. The rules are the ones in our prototype.
 
