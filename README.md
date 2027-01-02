@@ -7,6 +7,7 @@ The public page at https://aidefender.dev/. GitHub Pages serves the `main` branc
 - `marked-data/`: marked copies of a table
 - `meeting-places/`, `probing/`, `limits/`, `invented-company/`, `questions/`, `relay/`, `invented-names/`, `vault/`, `almost-right/`, `only-a-test/`, `empty-office/`: one defence each, with a short film. They, the menu of every page and the list on the landing page are written by a script in the private repository (`docs/site/pages.py`), so change them there
 - `assets/site.css`: the common styles; `assets/film.css`: the pages with a short film; `assets/menu.css` and `assets/menu.js`: the menu of every page
+- `presentation/`: the presentation film for companies and investors; the landing page shows it too
 - `simulation/`: AI against AI, with the film
 - `sleeper/`: a lie that agents remember; the data of one simulated run is inside the page
 - `signature/`: the person who approves, with thirty payments to try; nothing is sent anywhere

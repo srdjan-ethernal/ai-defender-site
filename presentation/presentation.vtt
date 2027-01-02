@@ -1,0 +1,219 @@
+WEBVTT
+
+00:00:01.900 --> 00:00:05.510
+It is twenty to three in the
+morning. Everyone has gone home.
+
+00:00:06.661 --> 00:00:09.461
+A letter arrives. It looks like an invoice.
+
+00:00:09.501 --> 00:00:13.881
+The company's AI assistant opens
+it, because that is its job.
+
+00:00:14.231 --> 00:00:18.949
+But one line in it was not written for
+people. It says: our account has changed.
+
+00:00:18.989 --> 00:00:19.934
+Pay today.
+
+00:00:20.583 --> 00:00:23.455
+Nobody broke in. Somebody wrote a letter.
+
+00:00:24.305 --> 00:00:26.059
+This is AI Defender.
+
+00:00:26.209 --> 00:00:28.639
+It protects a company from attacks by AI,
+
+00:00:28.679 --> 00:00:31.740
+and from attacks on the
+AI that works for it.
+
+00:00:32.391 --> 00:00:34.074
+Here is the same night again.
+
+00:00:34.114 --> 00:00:38.920
+The assistant reads the letter, and
+asks to pay forty-eight thousand euros.
+
+00:00:39.070 --> 00:00:43.340
+AI Defender remembers where the order
+came from: a letter from outside.
+
+00:00:43.380 --> 00:00:45.794
+So the payment is stopped at once.
+
+00:00:46.444 --> 00:00:50.002
+And if it is asked for again in
+the morning, a person decides,
+
+00:00:50.042 --> 00:00:52.207
+and sees where that account came from.
+
+00:00:52.247 --> 00:00:55.556
+One call to the real supplier,
+and the money stays.
+
+00:00:56.305 --> 00:01:00.311
+On other nights, the attacker is
+an AI itself. It doesn't sleep.
+
+00:01:00.351 --> 00:01:01.966
+It tries every door.
+
+00:01:02.216 --> 00:01:04.271
+So we leave something for it to find.
+
+00:01:04.311 --> 00:01:07.719
+A forgotten file, with a
+login that was planted there.
+
+00:01:07.969 --> 00:01:12.999
+It signs in. But the database is false,
+and every customer in it is invented.
+
+00:01:13.039 --> 00:01:15.760
+Now we know that somebody is inside.
+
+00:01:16.509 --> 00:01:19.576
+And when you share a real
+list, every copy is marked.
+
+00:01:19.616 --> 00:01:22.486
+If it leaks, you can see whose copy it was.
+
+00:01:23.336 --> 00:01:25.289
+All of this has already begun.
+
+00:01:25.329 --> 00:01:29.940
+Bitrise, a software company, was
+attacked with an AI hacking platform.
+
+00:01:29.980 --> 00:01:32.788
+The way in was one forgotten account.
+
+00:01:33.338 --> 00:01:38.545
+At Barracuda, a security company, one
+old key led to about ten cloud accounts,
+
+00:01:38.585 --> 00:01:40.280
+in forty-four hours.
+
+00:01:40.830 --> 00:01:44.883
+We have collected twenty-three cases
+like these, each with its source.
+
+00:01:44.923 --> 00:01:48.840
+First they cost money. Then they
+cost the trust of customers.
+
+00:01:49.590 --> 00:01:55.341
+AI Defender stands between your AI agents and
+everything that they can touch: what they read,
+
+00:01:55.381 --> 00:02:00.090
+what they remember, which tools they
+use, and where data and money go.
+
+00:02:00.440 --> 00:02:03.065
+An AI model advises. Fixed rules decide.
+
+00:02:03.105 --> 00:02:08.184
+However cleverly somebody writes to
+the model, it can't allow anything.
+
+00:02:08.634 --> 00:02:11.772
+And if something does go wrong,
+a map shows what was reached,
+
+00:02:11.812 --> 00:02:13.413
+and what to close first.
+
+00:02:13.863 --> 00:02:16.503
+Seventy-one defence
+strategies work together.
+
+00:02:16.543 --> 00:02:19.930
+Four of them we found in
+no other finished product.
+
+00:02:20.481 --> 00:02:21.112
+Here is one.
+
+00:02:21.152 --> 00:02:23.182
+Some requests are made up on purpose,
+
+00:02:23.222 --> 00:02:26.705
+to see whether the person who
+approves still reads them.
+
+00:02:27.055 --> 00:02:29.508
+And it runs on the company's own server.
+
+00:02:30.258 --> 00:02:35.281
+Why now? Because companies give their
+AI mail, documents and payments.
+
+00:02:35.321 --> 00:02:41.241
+In the European Union, fifty-five percent
+of large companies used AI in 2025.
+
+00:02:41.691 --> 00:02:47.799
+Gartner expects spending on securing AI to
+grow from three billion dollars in 2026,
+
+00:02:47.839 --> 00:02:50.633
+to about sixteen billion in 2030.
+
+00:02:51.383 --> 00:02:53.058
+We say openly where we are.
+
+00:02:53.098 --> 00:02:57.060
+The prototype works, but it has
+not guarded a real company yet.
+
+00:02:57.100 --> 00:03:00.690
+The first trials start on
+the fifteenth of January.
+
+00:03:01.440 --> 00:03:05.341
+If you run a company, start with
+two weeks in which it only watches.
+
+00:03:05.381 --> 00:03:07.369
+The trial costs six thousand euros.
+
+00:03:07.409 --> 00:03:11.816
+If it doesn't run on your server in
+that time, you get all of it back.
+
+00:03:12.567 --> 00:03:16.031
+If you invest, you would be
+joining at the very beginning.
+
+00:03:16.071 --> 00:03:20.441
+The prototype is built, the prices are
+set, and customers pay every year.
+
+00:03:20.481 --> 00:03:25.482
+A hundred companies on the middle plan
+would bring five million euros a year.
+
+00:03:26.232 --> 00:03:29.961
+And this is where we are going:
+a defender that acts by itself,
+
+00:03:30.001 --> 00:03:33.642
+as fast as the attacker,
+within limits that people set.
+
+00:03:34.492 --> 00:03:36.748
+Tonight, another letter will arrive.
+
+00:03:37.198 --> 00:03:38.916
+Somebody should be awake.
+
+00:03:40.067 --> 00:03:41.928
+AI Defender.
